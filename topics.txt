@@ -1,0 +1,354 @@
+﻿root_name
+Đau bụng kinh
+Đau bụng kinh nguyên phát
+Đau bụng kinh thứ phát
+Vô kinh
+Chứng kinh nguyệt ẩn
+Vô kinh nguyên phát
+Vô kinh thứ phát
+Hội chứng buồng trứng đa nang
+Hội chứng buồng trứng đa nang 
+U xơ tử cung
+Lạc nội mạc tử cung
+Bệnh viêm vùng chậu
+Viêm âm đạo
+Viêm âm đạo do trùng roi
+Viêm âm đạo không nhiễm trùng
+Viêm âm đạo do Trichomonas
+Viêm âm đạo do nấm Candida
+Viêm teo âm đạo
+Nhiễm nấm âm đạo
+Nhiễm khuẩn âm đạo
+Bệnh khí hư
+Đau khi quan hệ tình dục
+Loạn khuẩn âm đạo
+Bệnh vú lành tính
+Đau vú theo chu kỳ
+Đau vú không theo chu kỳ
+Viêm vú
+Tiết dịch núm vú
+Tuyến vú lành tính
+Xơ nang tuyến vú
+U nang tuyến vú
+Bướu sợi tuyến
+Viêm tuyến vú
+Hemophilia
+Bệnh Huntington
+Monosomy
+Khiếm khuyết ống thần kinh
+Trisomy 13
+Trisomy 18
+Trisomy 21
+Hội chứng Turner
+Polyp cổ tử cung
+Viêm gan B
+Viêm gan B cấp tính
+Viêm gan B mãn tính
+Viêm gan C
+Viêm gan siêu vi
+Viêm màng ối
+Rubella
+Giang mai
+Chlamydia
+Lậu
+Lao
+Bệnh lậu
+Bệnh giang mai
+Dị tật bẩm sinh
+Khuyết tật ống thần kinh
+Khuyết tật thành bụng
+Tim bẩm sinh
+Hội chứng Down
+Hội chứng tam nhiễm sắc thể 18 (hội chứng Edward)
+Huyết áp cao
+Tăng huyết áp mãn tính
+Cao huyết áp mãn tính
+Tiền sản giật
+Hội chứng HELLP
+Tiền sản giật chồng cao huyết áp mãn tính
+Thuỷ đậu
+Bệnh Herpes sinh dục
+Bệnh lây truyền qua đường tình dục (STDs)
+Bệnh lây truyền qua đường tình dục
+HIV
+AIDS
+Liên cầu khuẩn nhóm B
+Tiểu đường
+Tiểu đường loại 1
+Tiểu đường loại 2
+Tiền tiểu đường
+Sinh non
+Sinh cực non
+Động kinh
+Xơ gan
+Hội chứng truyền máu song thai (TMST)
+Bệnh xơ nang
+Bất đồng nhóm máu Rh
+Bệnh tán huyết
+Lộ tuyến cổ tử cung
+Chảy máu tử cung bất thường
+Tiểu không kiểm soát khi gắng sức
+Tiểu không tự chủ
+Huyết khối tĩnh mạch sâu
+Thuyên tắc phổi
+Tăng sinh nội mạc tử cung
+Tăng sinh nội mạc tử cung đơn thuần
+Tăng sinh nội mạc tử cung phức tạp
+Tăng sinh không điển hình đơn thuần
+Tăng sinh không điển hình phức tạp
+Nhiễm trùng đường niệu
+Viêm nang lông
+Viêm da tiếp xúc
+Nang tuyến Bartholin
+Địa y simplex chronicus
+Địa y sclerosus
+Địa y planus
+Đau âm hộ mãn tính
+Teo âm hộ
+Tân sinh trong biểu mô âm hộ (VIN)
+Ung thư âm hộ
+Đau bụng dưới kinh niên
+Hội chứng tiền kinh nguyệt
+Rối loạn tâm thần tiền kinh nguyệt
+Xuất huyết tử cung bất thường
+Ung thư buồng trứng
+Ung thư tử cung
+Sarcoma tử cung
+Ung thư nội mạc tử cung
+U nang buồng trứng
+Viêm vùng chậu
+Đau âm hộ mãn tính toàn bộ
+Đau âm hộ mãn tính khu trú
+Nhiễm trùng virus Papilloma ở người (HPV)
+SIDS
+Hội chứng FAS
+Béo phì
+Dị tật ống thần kinh
+Trứng trống (thai không phôi)
+Thai lưu
+Hở eo cổ tử cung
+Thai trứng
+Suy cổ tử cung
+Hội chứng kháng phospholipid (APS - hội chứng Hughes)
+Hội chứng kháng phospholipid
+Ối vỡ non trên thai non tháng (PPROM)
+Vàng da sơ sinh
+Vàng da do sữa mẹ
+Vàng da do không bú mẹ
+Serratia marcescens
+Cổ tử cung ngắn
+Ngưng thở ở trẻ sinh non
+Hội chứng suy hô hấp (RDS) ở trẻ sinh non
+Xuất huyết não thất (IVH) ở trẻ sinh non
+Còn ống động mạch (PDA) ở trẻ sinh non
+Viêm ruột hoại tử (NEC) ở trẻ sinh non
+Bệnh võng mạc ở trẻ sinh non (ROP)
+Vàng da ở trẻ sinh non
+Thiếu máu ở trẻ sinh non
+Loạn sản phế quản – phổi (BPD) ở trẻ sinh non
+Nhiễm trùng ở trẻ sinh non
+Virus Zika
+Teo âm đạo
+Khô âm đạo
+Hội chứng tiết niệu sinh dục thời kỳ mãn kinh (GSM)
+Bệnh động mạch vành
+Hội chứng Fitz-Hugh-Curtis
+"Hội chứng Fitz-Hugh-Curtis"""
+Viêm túi mật
+Viêm túi mật cấp tính
+Viêm túi mật mãn tính
+Hoại tử mỡ tuyến vú
+Ung thư dạ dày di truyền thể khuếch tán
+Bệnh chàm
+Viêm tiểu phế quản ở trẻ
+Rối loạn phụ khoa
+Các rối loạn phụ khoa phổ biến
+Triệu chứng phụ khoa thường gặp
+Mãn kinh
+Tầm quan trọng của việc khám phụ khoa
+Lời khuyên sức khỏe
+Tiền mãn kinh
+Gen
+Nhiễm sắc thể
+Yếu tố quyết định giới tính bé
+Rối loạn di truyền
+Rối loạn di truyền trội trên nhiễm sắc thể thường
+Rối loạn di truyền lặn trên nhiễm sắc thể thường
+Nguyên nhân gây rối loạn di truyền
+Nguyên nhân gây rối loạn NST
+Thể dị bội
+Người lành mang gen bệnh
+Rối loạn di truyền liên kết NST giới tính
+Rối loạn di truyền đa yếu tố
+Nguy cơ cao sinh con dị tật bẩm sinh
+Tư vấn di truyền
+Xét nghiệm tiền sản
+Sàng lọc trước sinh
+Xét nghiệm phát hiện người mang gen bệnh
+Đối tượng xét nghiệm mang gen bệnh
+Thời điểm xét nghiệm mang gen bệnh
+Xét nghiệm chẩn đoán
+Cách thực hiện xét nghiệm chẩn đoán
+Rủi ro xét nghiệm chẩn đoán
+Quyền quyết định xét nghiệm
+Bao cao su
+Thuốc tránh thai
+Que cấy tránh thai
+Thuốc ngừa thai
+Viên uống tránh thai kết hợp
+Phương pháp tránh thai có rào cản
+Thuốc diệt tinh trùng
+Miếng xốp tránh thai
+Màng ngăn âm đạo
+Mũ chụp cổ tử cung
+Thuốc tiêm tránh thai
+Phương pháp ngừa thai nội tiết phối hợp
+Viên uống nội tiết phối hợp
+Vòng âm đạo
+Miếng dán tránh thai
+Ngừa thai khẩn cấp
+Ngừa thai khẩn cấp Progestin
+Ngừa thai phối hợp (Yuzpe)
+Ngừa thai khẩn cấp Ulipristal
+Ngừa thai khẩn cấp IUD
+Biến chứng thai kỳ
+Rau tiền đạo
+Rau cài răng lược
+Mạch máu tiền đạo
+Nghén khi mang thai
+Hút thuốc trong thai kỳ
+Máu báo thai
+Chảy máu âm đạo khi mang thai
+Sẩy thai sớm
+Nhau bong non
+Nhau tiền đạo
+Nhau cài răng lược
+Công việc và thai kỳ
+Cử động thai
+Ba tháng giữa thai kỳ
+Ba tháng đầu thai kỳ
+Ba tháng cuối thai kỳ
+Xét nghiệm chẩn đoán có thai
+HIV và các xét nghiệm máu quan trọng khác khi mang thai
+Siêu âm ngã âm đạo
+Siêu âm trong thai kỳ
+Siêu âm
+Siêu âm sàng lọc
+Siêu âm thường
+Siêu âm nâng cao
+Siêu âm ngoài thai kỳ
+Đau lưng trong thai kỳ
+Soi cổ tử cung
+Công thức máu
+Nhóm máu
+Xét nghiệm nước tiểu
+Cấy nước tiểu
+Kháng thể Rh
+Xét nghiệm dung nạp đường
+GBS
+Sàng lọc dị tật thai
+Chẩn đoán dị tật thai
+Người mang gen
+Xét nghiệm theo dõi sức khỏe thai nhi
+Đếm cử động thai
+Test không đả kích
+Trắc đồ sinh vật lý (BPP)
+Trắc đồ sinh vật lý cải tiến
+Test co thắt đả kích
+Siêu âm Doppler động mạch rốn
+root_name
+Xét nghiệm sàng lọc
+Hội chứng Edwards
+Đối tượng sàng lọc
+Xét nghiệm sàng lọc quý I
+PAPP-A
+hCG
+Độ mờ da gáy
+Xét nghiệm sàng lọc quý II
+AFP
+Estriol
+Inhibin A
+Sàng lọc kết hợp
+Chẩn đoán tiền sản
+X quang
+Chụp X quang khi mang thai
+Đau chân trong thai kỳ
+Tăng tiết mồ hôi khi mang thai
+Phân loại huyết áp
+Tăng huyết áp thai kỳ
+Tiểu đường thai kỳ
+Quần áo cho bà bầu
+Sử dụng thuốc trong thai kỳ
+Thuốc gây hậu quả nghiêm trọng
+Rượu trong thai kỳ
+Caffeine trong thai kỳ
+Thuốc kê đơn và không kê đơn
+Thống kê lạm dụng thuốc
+Thuốc an toàn trong thai kỳ
+Say tàu xe khi mang thai
+Trầm cảm khi mang thai
+Thai ngoài tử cung
+Tiểu đường tiền thai kỳ
+Du lịch trong thai kỳ
+Quan hệ tình dục khi mang thai
+Ngôi mông
+Ngoại xoay thai (ECV)
+Ngày sinh dự kiến
+Thai quá ngày
+Theo dõi tim thai bằng thiết bị điện tử
+Thử nghiệm không áp lực
+Đo chỉ số sinh lý học
+Thử nghiệm có cơn co tử cung
+Khởi phát chuyển dạ
+Làm mềm cổ tử cung
+Bóc tách màng ối
+Bấm ối
+Sử dụng oxytocin
+Nguy cơ khi sinh con muộn
+Khả năng sinh sản
+Nguy cơ bệnh lý khi sinh con muộn
+Xét nghiệm sàng lọc và chẩn đoán
+Mang đa thai
+Nguy cơ của đa thai
+Mổ lấy thai
+Chuẩn bị trước khi mang thai
+Chăm sóc khi mang thai
+Máu dây rốn
+Tế bào gốc
+Tế bào gốc máu dây rốn
+Ngân hàng máu dây rốn
+Ngân hàng máu dây rốn cộng đồng
+Ngân hàng máu dây rốn cá nhân
+Lấy máu dây rốn
+Song thai
+Song thai khác trứng
+Song thai cùng trứng
+Song thai bất tương xứng
+Ra máu âm đạo trong thai kỳ
+Sẩy thai
+Thai lạc chỗ
+Ra máu cuối thai kỳ
+Rau bong non
+Chuyển dạ sinh non
+Xét nghiệm tầm soát người mang gen
+Đai an toàn khi mang thai
+Túi khí và thai phụ
+Vị trí ngồi khi mang thai
+Tai nạn xe hơi khi mang thai
+Viêm vú sau sinh
+Rối loạn chức năng tình dục ở nữ giới
+Thời kỳ mãn kinh
+Estrogen
+Liệu pháp hormone
+Loãng xương
+Progestin
+Mô tuyến vú
+Phát hiện khối u ở vú
+Ngủ trong thời gian mang thai
+Chăm sóc răng miệng khi mang thai
+U nướu thai kỳ
+Răng nhiễm Tetracycline
+Chế độ ăn trong thai kỳ
+Sức khỏe răng miệng và sức khỏe toàn thân
+
+

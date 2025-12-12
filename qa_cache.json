@@ -1,0 +1,58 @@
+{
+  "Hội chứng tam nhiễm sắc thể 18_symptom_answer": "Xin lỗi, nhưng bạn chưa cung cấp thông tin cụ thể về \"{entity_name}\" hay bất kỳ nội dung y học nào để tôi tổng hợp và trả lời. Nếu bạn có thể cung cấp thông tin chi tiết, tôi sẽ rất vui được hỗ trợ bạn.",
+  "Hội chứng tam nhiễm sắc thể 18_symptom_questions": [
+    "Hội chứng tam nhiễm sắc thể 18 có gây chậm phát triển trí tuệ không?",
+    "Chậm phát triển trí tuệ trong hội chứng tam nhiễm sắc thể 18 có nghiêm trọng không?",
+    "Nguyên nhân gây chậm phát triển trí tuệ trong hội chứng tam nhiễm sắc thể 18 là gì?",
+    "Chậm phát triển trí tuệ trong hội chứng tam nhiễm sắc thể 18 có thể cải thiện được không?",
+    "Hội chứng tam nhiễm sắc thể 18 có ảnh hưởng như thế nào đến sự phát triển trí tuệ của trẻ?"
+  ],
+  "Hội chứng tam nhiễm sắc thể 18_cause_answer": "Hội chứng tam nhiễm sắc thể 18, còn được gọi là hội chứng Edwards, là một rối loạn di truyền xảy ra khi một người thừa một bản sao của nhiễm sắc thể 18. Bình thường, mỗi người có 46 nhiễm sắc thể, gồm 23 cặp. Trong trường hợp này, thay vì có 2 bản sao của nhiễm sắc thể 18, người bệnh có 3 bản sao, dẫn đến nhiều bất thường phát triển và chức năng cơ thể.\n\nNguyên nhân chính của hội chứng này là do sự bất thường trong quá trình phân chia tế bào (meiosis) của trứng hoặc tinh trùng, khiến cho tinh trùng hoặc trứng mang thêm một bản sao của nhiễm sắc thể 18. Khi hợp tử được thụ tinh, nó sẽ có 47 nhiễm sắc thể thay vì 46.\n\nTriệu chứng của hội chứng tam nhiễm sắc thể 18 có thể rất đa dạng và nghiêm trọng, bao gồm:\n- Trì hoãn phát triển thai nhi và sinh non.\n- Khuyết tật tim bẩm sinh, như thông liên nhĩ, hở van hai lá.\n- Dị tật cơ xương, bao gồm các ngón tay và chân ngắn, bàn chân hình kẹp, và chậm vận động.\n- Dị tật hệ thần kinh, như dị tật não và tiểu não, chậm phát triển trí tuệ.\n- Dị tật hệ tiêu hóa, như thoát vị rốn, thoát vị hoành.\n- Các vấn đề về thận và đường tiết niệu.\n- Suy hô hấp và khó khăn trong việc ăn uống.\n- Gặp phải các vấn đề về da, mắt, và tai.\n\nChẩn đoán hội chứng tam nhiễm sắc thể 18 thường được thực hiện qua xét nghiệm di truyền trước sinh hoặc sau sinh. Xét nghiệm này giúp xác định số lượng và cấu trúc của các nhiễm sắc thể. Điều trị chủ yếu tập trung vào quản lý các triệu chứng và cung cấp hỗ trợ đa ngành, bao gồm chăm sóc y tế, vật lý trị liệu, và các dịch vụ hỗ trợ khác để cải thiện chất lượng cuộc sống của người bệnh.",
+  "Hội chứng tam nhiễm sắc thể 18_cause_questions": [
+    "Hội chứng tam nhiễm sắc thể 18 xảy ra do nguyên nhân gì?",
+    "Việc thừa một nhiễm sắc thể 18 có gây ra hội chứng này không?",
+    "Làm thế nào để xác định một người có thừa một nhiễm sắc thể 18?",
+    "Thừa một nhiễm sắc thể 18 ảnh hưởng như thế nào đến sức khỏe?",
+    "Nguyên nhân chính của hội chứng tam nhiễm sắc thể 18 là gì?"
+  ],
+  "Hội chứng tam nhiễm sắc thể 18_complication_answer": "Hội chứng tam nhiễm sắc thể 18, còn được gọi là hội chứng Edwards, là một rối loạn di truyền do sự hiện diện của một bản sao phụ thêm của nhiễm sắc thể 18. Trong hội chứng này, trẻ thường có nhiều dị tật bẩm sinh nghiêm trọng ảnh hưởng đến nhiều cơ quan và hệ thống trong cơ thể. Do mức độ nghiêm trọng của các dị tật này, tỷ lệ tử vong cho trẻ mắc hội chứng tam nhiễm sắc thể 18 rất cao. Nhiều trẻ không sống qua được giai đoạn sơ sinh, và những trẻ may mắn sống sót cũng thường có đời sống ngắn và gặp nhiều vấn đề sức khỏe phức tạp.",
+  "Hội chứng tam nhiễm sắc thể 18_complication_questions": [
+    "Hội chứng tam nhiễm sắc thể 18 có thể gây tử vong cho trẻ như thế nào?",
+    "Nguyên nhân nào dẫn đến tử vong ở trẻ bị hội chứng tam nhiễm sắc thể 18?",
+    "Hội chứng này ảnh hưởng đến sức khỏe của trẻ như thế nào để dẫn đến tử vong?",
+    "Có biện pháp nào ngăn ngừa tử vong ở trẻ bị hội chứng tam nhiễm sắc thể 18 không?",
+    "Những yếu tố nào làm tăng nguy cơ tử vong ở trẻ mắc hội chứng tam nhiễm sắc thể 18?"
+  ],
+  "Vàng da_symptom_answer": "Vàng da là một tình trạng y học đặc trưng bởi việc da và kết mạc mắt có màu vàng. Cụ thể, khi xuất hiện vàng da, người bệnh sẽ thấy da của mình có màu vàng rõ rệt, đặc biệt là ở các vùng da hở như mặt, cổ, và lòng bàn tay. Bên cạnh đó, kết mạc mắt, là phần trắng của mắt, cũng chuyển sang màu vàng. Đây là những biểu hiện điển hình của vàng da, thể hiện qua màu vàng của da và mắt.",
+  "Vàng da_symptom_questions": [
+    "Dấu hiệu nào cho thấy bạn có thể bị vàng da?",
+    "Da bị vàng là dấu hiệu của bệnh gì?",
+    "Kết mạc mắt bị vàng có phải là triệu chứng của vàng da không?",
+    "Mắt có màu vàng có thể do nguyên nhân gì?",
+    "Da có màu vàng có liên quan đến vàng da không?"
+  ],
+  "Vàng da_treatment_answer": "Vàng da ở trẻ sơ sinh là tình trạng da và mắt chuyển màu vàng do nồng độ bilirubin trong máu tăng cao. Có ba biện pháp chính được áp dụng trong điều trị vàng da:\n\n1. **Tăng cường cho bú**: Việc cho trẻ bú thường xuyên và đủ lượng sẽ giúp trẻ thải trừ bilirubin qua phân và nước tiểu. Nên cho trẻ bú ít nhất 8-12 lần mỗi ngày, đảm bảo rằng trẻ bú đủ no.\n\n2. **Tạm ngưng bú mẹ**: Trong một số trường hợp, bác sĩ có thể建议 tạm ngưng cho bú mẹ và chuyển sang sữa công thức để kiểm soát nồng độ bilirubin. Điều này thường xảy ra khi nồng độ bilirubin quá cao và cần giảm nhanh chóng.\n\n3. **Chiếu đèn**: Chiếu đèn là phương pháp điều trị phổ biến cho vàng da. Trẻ được đặt dưới đèn đặc biệt, giúp chuyển đổi bilirubin trong máu thành dạng dễ thải ra ngoài qua nước tiểu và phân. Việc chiếu đèn thường được thực hiện tại bệnh viện, nhưng có thể được áp dụng tại nhà trong trường hợp nhẹ.\n\nNhững biện pháp này cần được thực hiện theo hướng dẫn của bác sĩ để đảm bảo an toàn và hiệu quả.",
+  "Vàng da_treatment_questions": [
+    "Tăng cường cho bú có giúp cải thiện vàng da ở trẻ sơ sinh không?",
+    "Trong trường hợp nào cần tạm ngưng bú mẹ khi trẻ bị vàng da?",
+    "Chiếu đèn điều trị vàng da cần thực hiện trong bao lâu?",
+    "Có nên kết hợp tăng cường cho bú và chiếu đèn để điều trị vàng da?",
+    "Tạm ngưng bú mẹ có ảnh hưởng gì đến quá trình điều trị vàng da?"
+  ],
+  "Vàng da_cause_answer": "Vàng da ở trẻ sơ sinh có thể xảy ra do nhiều nguyên nhân. Trong một số trường hợp, trẻ không được bú đủ sữa, hoặc việc bú mẹ không được khởi đầu tốt, dẫn đến nguy cơ vàng da. Việc ngậm vú mẹ không đúng cách hoặc việc cho trẻ bú bằng những thực phẩm thay thế có thể làm gián đoạn quá trình bú mẹ, ảnh hưởng đến việc loại bỏ bilirubin. Có thể có mối liên hệ giữa những chất có trong sữa mẹ với sự ức chế quá trình ly giải bilirubin, dẫn đến tăng nồng độ bilirubin trong máu. Tình trạng tăng nồng độ bilirubin máu cũng có thể do sự ly giải sinh lý của hồng cầu. Tuy nhiên, gan của trẻ sơ sinh chưa phát triển đầy đủ, hoạt động gan chưa tốt, do đó không đủ khả năng loại bỏ bilirubin ra khỏi dòng máu, dẫn đến hiện tượng vàng da.",
+  "Vàng da_cause_questions": [
+    "Nguyên nhân nào gây ra vàng da ở người lớn?",
+    "Vàng da có thể xuất phát từ những nguyên nhân nào ở trẻ sơ sinh?",
+    "Những yếu tố nào có thể dẫn đến tình trạng vàng da?",
+    "Vàng da có phải do gan bị tổn thương gây ra không?",
+    "Có những nguyên nhân nào gây vàng da mà chúng ta thường bỏ qua?"
+  ],
+  "Vàng da_detail_answer": "Vàng da là hiện tượng thường gặp ở trẻ sơ sinh và có thể xuất hiện trong vòng 2 đến 3 ngày sau sinh. Vàng da sinh lý thường dần lắng xuống sau một thời gian, nhưng có thể kéo dài từ 3 đến 12 tuần sau sinh, đặc biệt là vàng da do sữa mẹ. Bilirubin, chất gây vàng da, được hình thành từ sự ly giải sinh lý của hồng cầu và được chuyển hóa và đào thải qua gan. Vàng da sinh lý là phổ biến và không gây nguy hiểm cho大多数婴儿. 然而，对于肤色较深的婴儿，黄疸可能较难察觉，因此在自然光线下观察婴儿的皮肤和眼白是最容易发现黄疸的方法。\n\n（注：最后一句翻译时出现了语言不一致的情况，以下是修正后的版本：）\n\n然而，对于肤色较深的婴儿，黄疸可能较难察觉，因此在自然光线下观察婴儿的皮肤和眼白是最容易发现黄疸的方法。大多数婴儿的黄疸是生理性的，不会造成危险。\n\n为了确保内容完全符合要求，以下是重新整理的纯越南语版本：\n\nVàng da là hiện tượng thường gặp ở trẻ sơ sinh và có thể xuất hiện trong vòng 2 đến 3 ngày sau sinh. Vàng da sinh lý thường dần lắng xuống sau một thời gian, nhưng có thể kéo dài từ 3 đến 12 tuần sau sinh, đặc biệt là vàng da do sữa mẹ. Bilirubin, chất gây vàng da, được hình thành từ sự ly giải sinh lý của hồng cầu và được chuyển hóa và đào thải qua gan. Vàng da sinh lý là phổ biến và không gây nguy hiểm cho hầu hết trẻ sơ sinh. Tuy nhiên, vàng da có thể khó nhận biết hơn ở những bé có da tối màu, vì vậy việc quan sát dưới ánh sáng tự nhiên là cách tốt nhất để phát hiện hiện tượng này.",
+  "Vàng da_detail_questions": [
+    "Chi tiết về vàng da trong thai kỳ là gì?",
+    "Vàng da có thể gây ra các triệu chứng cụ thể nào?",
+    "Nguyên nhân chi tiết của vàng da ở phụ nữ là gì?",
+    "Cách chẩn đoán cụ thể vàng da như thế nào?",
+    "Chi tiết về cách điều trị vàng da là gì?"
+  ]
+}

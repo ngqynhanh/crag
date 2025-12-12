@@ -1,0 +1,1436 @@
+﻿question,labels,has_context
+Ai có nguy cơ cao bị rong kinh,riskfactor,0
+Những điều cần biết về sẩy thai,detail,0
+Cần biết những gì về sẩy thai?,detail,0
+Những điều cần lưu ý khi gặp phải sẩy thai là gì?,detail,0
+Phân loại sinh non cùng dấu hiệu nhận biết,subdisease|symptom,0
+Nên làm gì khi có viêm nội mạc tử cung,advice,0
+Cách xử lý tình trạng viêm nội mạc tử cung là gì?,advice,0
+"Khi mắc viêm nội mạc tử cung, nên làm gì để điều trị?",advice,0
+Bệnh u nang buồng trứng chia thành những thể nào,subdisease,0
+nhiễm HPV liên quan đến chủ đề gì,topic,0
+Nhiễm HPV liên quan đến vấn đề gì?,topic,0
+Nhiễm HPV có liên quan đến chủ đề nào trong y khoa không?,topic,0
+Vì sao mắc tiền mãn kinh và có triệu chứng gì,symptom|cause,0
+Tiền mãn kinh có những triệu chứng gì?,symptom|cause,0
+Tại sao tôi lại có triệu chứng tiền mãn kinh?,symptom|cause,0
+Yếu tố làm tăng khả năng mắc viêm âm đạo,riskfactor,0
+Những yếu tố nào làm tăng nguy cơ mắc viêm âm đạo?,riskfactor,0
+Điều gì khiến một người dễ bị viêm âm đạo hơn?,riskfactor,0
+Tình huống nào dễ dẫn tới tiểu không kiểm soát,riskfactor,0
+Tình huống nào dễ khiến mình bị tiểu không kiểm soát?,riskfactor,0
+Khi nào dễ bị tiểu không kiểm soát?,riskfactor,0
+Vai trò của lạc nội mạc tử cung trong y học,application,0
+Khi nào thì biết mình đang mắc rong kinh,symptom,0
+mãn kinh thường gặp ở nam hay nữ,population,0
+Mãn kinh ở nam hay nữ phổ biến hơn?,population,0
+"Ai dễ bị mãn kinh hơn, nam hay nữ?",population,0
+khí hư có mùi hôi liên quan tới bệnh nào,disease,0
+Các thể của u xơ tử cung,subdisease,0
+U xơ tử cung có những dạng nào?,subdisease,0
+Nói chung về các loại u xơ tử cung?,subdisease,0
+Những điều cần biết về sinh non,detail,0
+"Khi gặp tình trạng tiền sản giật, cách sử dụng đau bụng kinh ra sao?",detail,0
+Cần nắm rõ những thông tin gì về hiện tượng sinh non?,detail,0
+Nguyên nhân phổ biến nhất của thai lưu,cause,0
+Nguyên nhân nào thường gặp nhất gây thai chết lưu?,cause,0
+Thai chết lưu thường do yếu tố gì?,cause,0
+Các phương pháp chữa u xơ tử cung,treatment,0
+thai ngoài tử cung: biến chứng và hướng điều trị,treatment|complication,0
+Kể tên các dạng đau bụng kinh,subdisease,0
+Các loại đau bụng kinh thường gặp là gì?,subdisease,0
+Đau bụng kinh có những dạng nào?,subdisease,0
+Tác dụng thực tiễn của viêm vùng chậu,application,0
+đau rát âm hộ có thể do bệnh gì gây ra,disease,0
+Cách xử lý an toàn khi gặp đa nang buồng trứng,advice,0
+khí hư có mùi hôi là biểu hiện của bệnh gì,disease,0
+Có bệnh nền nào khiến đa kinh nặng hơn không,riskfactor,0
+Vai trò của viêm niệu đạo trong y học,application,0
+Phân loại viêm buồng trứng,subdisease,0
+Viêm buồng trứng có những loại nào?,subdisease,0
+Viêm buồng trứng được phân loại thế nào?,subdisease,0
+Yếu tố nguy cơ và cách phòng tránh vô kinh,riskfactor|prevention,0
+Nếu mang thai ngoài tử cung thì điều trị như thế nào?,riskfactor|prevention,0
+Vô kinh có nguy cơ do những yếu tố nào?,riskfactor|prevention,0
+Làm thế nào để ngừa nhiễm nấm âm đạo,prevention,0
+Làm sao để tránh bị nấm âm đạo?,prevention,0
+Cách phòng ngừa nấm âm đạo?,prevention,0
+Khi mãn kinh thì nên đi khám ngay không,advice,0
+Mãn kinh có cần đi khám ngay không?,advice,0
+Khi nào nên đi khám ngay sau khi mãn kinh?,advice,0
+Tình huống nào dễ dẫn tới u xơ tử cung,riskfactor,0
+Những trường hợp nào dễ bị u xơ tử cung?,riskfactor,0
+U xơ tử cung thường gặp ở những tình huống nào?,riskfactor,0
+Rủi ro lâu dài của viêm nội mạc tử cung,complication,0
+Viêm nội mạc tử cung có nguy hiểm lâu dài không?,complication,0
+Rủi ro dài hạn của viêm nội mạc tử cung?,complication,0
+Lời khuyên khi bị viêm vùng chậu,advice,0
+Bạn có lời khuyên gì cho người bị viêm vùng chậu?,advice,0
+Những lời khuyên nào hữu ích cho người mắc viêm vùng chậu?,advice,0
+Định nghĩa và đối tượng nguy cơ của ung thư nội mạc tử cung,definition|population,0
+Có vaccine hoặc thuốc dự phòng sẩy thai không,prevention,0
+Tại sao nhiều người mắc viêm cổ tử cung,cause,0
+Viêm cổ tử cung phổ biến vì lý do gì?,cause,0
+Tại sao viêm cổ tử cung gặp nhiều như vậy?,cause,0
+mãn kinh có gây di chứng gì không,complication,0
+Mãn kinh có di chứng gì không?,complication,0
+đau bụng kinh là thuật ngữ chỉ điều gì,definition,0
+Đau bụng kinh chỉ gì trong y học?,definition,0
+Thuật ngữ đau bụng kinh dùng để mô tả điều gì?,definition,0
+u nang buồng trứng bao gồm những gì,detail,0
+Huyết áp cao có thể gây ra đa kinh như thế nào?,detail,0
+U nang buồng trứng gồm những loại nào?,detail,0
+Cách phòng ngừa viêm âm đạo,prevention,0
+Cách tốt nhất để phòng tránh đa kinh,prevention,0
+Khi bị viêm vùng chậu nên làm gì và chữa thế nào,advice|treatment,0
+Bị viêm vùng chậu phải làm sao?,advice|treatment,0
+Cách chữa viêm vùng chậu như thế nào?,advice|treatment,0
+viêm cổ tử cung liên quan đến chủ đề gì,topic,0
+Có bệnh nền nào khiến viêm nội mạc tử cung nặng hơn không,riskfactor,0
+Điều trị thai ngoài tử cung như thế nào,treatment,0
+Lối sống nào làm tăng nguy cơ viêm buồng trứng,riskfactor,0
+Lối sống nào dễ gây viêm buồng trứng?,riskfactor,0
+Làm sao để giảm nguy cơ viêm buồng trứng?,riskfactor,0
+Phòng bệnh hội chứng buồng trứng đa nang thế nào,prevention,0
+Cách phòng ngừa hội chứng buồng trứng đa nang?,prevention,0
+Làm sao để phòng ngừa hội chứng buồng trứng đa nang?,prevention,0
+Ai có nguy cơ cao bị lạc nội mạc tử cung,riskfactor,0
+Những ai có khả năng cao mắc phải bệnh lạc nội mạc tử cung?,riskfactor,0
+Ai dễ gặp phải tình trạng lạc nội mạc tử cung?,riskfactor,0
+viêm vùng chậu: biến chứng và hướng điều trị,treatment|complication,0
+Viêm vùng chậu có nguy hiểm không và điều trị thế nào?,treatment|complication,0
+Biến chứng của viêm vùng chậu và cách điều trị ra sao?,treatment|complication,0
+Những điều cần tránh khi có thống kinh,advice,0
+Khái niệm về đa nang buồng trứng,definition,0
+đa nang buồng trứng liên quan đến chủ đề gì,topic,0
+ngứa vùng kín là biểu hiện của bệnh gì,disease,0
+Khi bị rong kinh nên làm gì và chữa thế nào,advice|treatment,0
+Rong kinh thì phải làm gì và cách chữa như thế nào?,advice|treatment,0
+"Mình bị rong kinh, cần phải làm gì và chữa ra sao?",advice|treatment,0
+Có bệnh nền nào khiến loạn khuẩn âm đạo nặng hơn không,riskfactor,0
+Các bệnh nền nào làm loạn khuẩn âm đạo nặng hơn?,riskfactor,0
+Loạn khuẩn âm đạo có thể nặng hơn nếu mắc bệnh gì?,riskfactor,0
+Thông tin về viêm niệu đạo,topic,0
+u nang buồng trứng xuất hiện từ yếu tố nào,cause,0
+Những yếu tố nào gây ra u nang buồng trứng?,cause,0
+U nang buồng trứng do yếu tố gì?,cause,0
+Kể tên các dạng sinh non,subdisease,0
+đau vùng chậu liên quan tới bệnh nào,disease,0
+Mô tả chi tiết về tiền mãn kinh,detail,0
+Tiền mãn kinh là gì và diễn biến thế nào?,detail,0
+Các triệu chứng của tiền mãn kinh ra sao?,detail,0
+thai lưu thường gặp ở nam hay nữ,population,0
+Thai lưu có phổ biến hơn ở giới tính nào?,population,0
+Giới tính nào có nguy cơ cao hơn về thai lưu?,population,0
+Phân loại mãn kinh,subdisease,0
+Mãn kinh có những loại nào?,subdisease,0
+Phân loại mãn kinh ra sao?,subdisease,0
+Điều gì gây ra viêm nội mạc tử cung,cause,0
+Thế nào gây ra viêm nội mạc tử cung?,cause,0
+Nguyên nhân của viêm nội mạc tử cung là gì vậy?,cause,0
+Phác đồ cho rong kinh,treatment,0
+Điều trị rong kinh theo phác đồ như thế nào?,treatment,0
+Phác đồ điều trị rong kinh cụ thể ra sao?,treatment,0
+Nếu có lạc nội mạc tử cung thì cần kiêng gì,advice,0
+Có lạc nội mạc tử cung nên kiêng gì?,advice,0
+Cần hạn chế gì nếu bị lạc nội mạc tử cung?,advice,0
+Những điều cần tránh khi có ung thư nội mạc tử cung,advice,0
+"Ung thư nội mạc tử cung, cần tránh những gì?",advice,0
+Có những điều gì cần kiêng khi bị ung thư nội mạc tử cung?,advice,0
+viêm đường tiết niệu có dấu hiệu ban đầu ra sao,symptom,0
+Những dấu hiệu đầu tiên của viêm đường tiết niệu là gì?,symptom,0
+Dấu hiệu ban đầu của viêm đường tiết niệu là gì?,symptom,0
+Điều trị viêm buồng trứng có cần phẫu thuật không,treatment,0
+Đau bụng kinh có thể giảm nhờ xét nghiệm nước tiểu không?,treatment,0
+Phẫu thuật có cần thiết trong điều trị viêm buồng trứng?,treatment,0
+Nguyên nhân sâu xa dẫn tới ung thư nội mạc tử cung,cause,0
+Siêu âm nâng cao có thể phát hiện được các thể ung thư cổ tử cung nào?,cause,0
+Nguyên nhân sâu xa của ung thư nội mạc tử cung là gì?,cause,0
+Điều trị mãn kinh như thế nào,treatment,0
+Tóm tắt thai lưu,definition,0
+Thai lưu có thể phát hiện sớm được không?,definition,0
+Thai lưu có những dấu hiệu nào để nhận biết?,definition,0
+Vì sao mắc sẩy thai và có triệu chứng gì,symptom|cause,0
+Ai có khả năng mắc sẩy thai cao nhất,population,0
+Người nào dễ bị sảy thai nhất?,population,0
+Ai có nguy cơ cao bị sảy thai?,population,0
+Làm sao nhận biết thai lưu,symptom,0
+Làm cách nào để biết thai đã lưu?,symptom,0
+Những dấu hiệu nào cho thấy thai bị lưu?,symptom,0
+Ai có nguy cơ cao bị loạn khuẩn âm đạo,riskfactor,0
+Những người nào dễ bị loạn khuẩn âm đạo?,riskfactor,0
+Ai có khả năng mắc lạc nội mạc tử cung cao nhất,population,0
+Nhóm người nào dễ bị lạc nội mạc tử cung nhất?,population,0
+Ai có nguy cơ cao mắc bệnh lạc nội mạc tử cung?,population,0
+Tình huống nào dễ dẫn tới viêm nội mạc tử cung,riskfactor,0
+U xơ tử cung có哪些类型会在Pap试验中显示？,riskfactor,0
+在Pap涂片检查中，会出现哪几种子宫肌瘤？,riskfactor,0
+ung thư buồng trứng là bệnh gì,disease,0
+viêm vùng chậu là thuật ngữ chỉ điều gì,definition,0
+Viêm vùng chậu nghĩa là gì vậy?,definition,0
+Viêm vùng chậu chỉ cái gì nhỉ?,definition,0
+Cách xử lý an toàn khi gặp lạc nội mạc tử cung,advice,0
+Khi nào cần thực hiện các biện pháp an toàn trong quá trình điều trị lạc nội mạc tử cung?,advice,0
+Cách tiếp cận an toàn khi phát hiện lạc nội mạc tử cung là gì?,advice,0
+Bác sĩ thường khuyên gì cho tiền mãn kinh,advice,0
+Tiền mãn kinh nên làm gì theo lời khuyên của bác sĩ?,advice,0
+Bác sĩ thường chỉ dẫn gì cho phụ nữ tiền mãn kinh?,advice,0
+Triệu chứng và cách điều trị đau bụng kinh,symptom|treatment,0
+Dấu hiệu và cách chữa đau bụng kinh?,symptom|treatment,0
+Điều trị đau bụng kinh như thế nào?,symptom|treatment,0
+Ứng dụng của tiền mãn kinh trong điều trị,application,0
+đau rát âm hộ là biểu hiện của bệnh gì,disease,0
+Các dấu hiệu nhận biết nhiễm nấm âm đạo,symptom,0
+Dấu hiệu để nhận biết nhiễm nấm âm đạo?,symptom,0
+Làm sao biết mình đang bị nhiễm nấm âm đạo?,symptom,0
+Ai dễ bị u xơ tử cung,population,0
+Ai thường bị u xơ tử cung?,population,0
+Những người nào dễ mắc u xơ tử cung?,population,0
+chảy máu âm đạo bất thường thường gặp trong bệnh gì,disease,0
+Nguyên nhân phổ biến nhất của u xơ tử cung,cause,0
+U xơ tử cung thường do nguyên nhân gì?,cause,0
+Nguyên nhân nào gây u xơ tử cung phổ biến nhất?,cause,0
+Yếu tố nguy cơ và cách phòng tránh u nang buồng trứng,riskfactor|prevention,0
+Điều gì gây ra viêm niệu đạo,cause,0
+Viêm niệu đạo do nguyên nhân gì gây ra?,cause,0
+Điều gì dẫn đến tình trạng viêm niệu đạo?,cause,0
+Những phân nhóm đặc trưng của hội chứng buồng trứng đa nang,subdisease,0
+Hội chứng buồng trứng đa nang có những loại nào?,subdisease,0
+Đặc điểm nhận biết các nhóm của hội chứng buồng trứng đa nang?,subdisease,0
+Đối tượng nào cần lưu ý về u nang buồng trứng,population,0
+ung thư buồng trứng thường gặp ở lứa tuổi nào,population,0
+Ung thư buồng trứng thường xuất hiện ở độ tuổi bao nhiêu?,population,0
+Độ tuổi nào dễ mắc phải ung thư buồng trứng nhất?,population,0
+mãn kinh là biểu hiện của bệnh gì,disease,0
+Mãn kinh có phải là dấu hiệu của bệnh gì không?,disease,0
+Mãn kinh có thể là biểu hiện của bệnh gì?,disease,0
+tiểu không kiểm soát: biến chứng và hướng điều trị,treatment|complication,0
+Tiểu không kiểm soát có nguy hiểm không và cách điều trị?,treatment|complication,0
+Biến chứng của tiểu không kiểm soát và cách khắc phục?,treatment|complication,0
+viêm cổ tử cung nếu không chữa có nguy hiểm không,complication,0
+Những yếu tố nào làm tăng nguy cơ đau bụng kinh sau siêu âm nâng cao?,complication,0
+Viêm cổ tử cung không chữa có nguy hiểm không?,complication,0
+Nguyên nhân sâu xa dẫn tới nhiễm HPV,cause,0
+Nguyên nhân chính gây nhiễm HPV là gì?,cause,0
+Tại sao dễ bị nhiễm HPV?,cause,0
+Đối tượng nào thường mắc thai lưu,population,0
+Những người nào thường gặp phải tình trạng thai lưu?,population,0
+Ai là đối tượng dễ gặp phải hiện tượng thai lưu?,population,0
+Ý nghĩa lâm sàng của u xơ tử cung,application,0
+khó chịu khi tiểu là biểu hiện của bệnh gì,disease,0
+Biểu hiện khó chịu khi đi tiểu có thể chỉ ra bệnh lý gì?,disease,0
+"Khi đi tiểu thấy khó chịu, đó là dấu hiệu của bệnh gì?",disease,0
+viêm buồng trứng có mấy thể chính,subdisease,0
+Định nghĩa lạc nội mạc tử cung,definition,0
+Lạc nội mạc tử cung là bệnh gì?,definition,0
+Định nghĩa của lạc nội mạc tử cung là gì?,definition,0
+Trong đa kinh thì có nội dung gì,topic,0
+Đa kinh bao gồm những gì?,topic,0
+Nội dung chính của đa kinh là gì?,topic,0
+loạn khuẩn âm đạo nếu không chữa có nguy hiểm không,complication,0
+Có thể gặp phải những nguy hiểm gì nếu không điều trị loạn khuẩn âm đạo?,complication,0
+"Nếu không chữa trị, loạn khuẩn âm đạo có thể gây ra những hậu quả nghiêm trọng gì?",complication,0
+Dấu hiệu đa nang buồng trứng,symptom,0
+Dấu hiệu nhận biết đa nang buồng trứng là gì?,symptom,0
+Thế nào là triệu chứng của bệnh đa nang buồng trứng?,symptom,0
+Các điểm chính của viêm vùng chậu,topic,0
+Thông tin về sinh non,topic,0
+Phác đồ cho thai lưu,treatment,0
+"Thai lưu, cần làm gì?",treatment,0
+Phác đồ điều trị thai lưu là gì?,treatment,0
+Cách chữa nhiễm nấm âm đạo là gì,treatment,0
+Điều trị hội chứng buồng trứng đa nang có cần phẫu thuật không,treatment,0
+Điều trị hội chứng buồng trứng đa nang có cần phẫu thuật?,treatment,0
+Phẫu thuật có cần thiết trong điều trị hội chứng buồng trứng đa nang không?,treatment,0
+Nguy cơ về sức khỏe khi bị mãn kinh,complication,0
+Mãn kinh có những nguy cơ sức khỏe gì?,complication,0
+Mãn kinh gây ra những vấn đề sức khỏe nào?,complication,0
+viêm vùng chậu liên quan đến chủ đề gì,topic,0
+Nguyên nhân và đối tượng dễ mắc ung thư nội mạc tử cung,cause|population,0
+Vì sao mắc nhiễm HPV và có triệu chứng gì,symptom|cause,0
+HPV gây ra những triệu chứng gì?,symptom|cause,0
+Tại sao tôi lại mắc HPV và có dấu hiệu gì?,symptom|cause,0
+Định nghĩa viêm cổ tử cung,definition,0
+Nếu viêm cổ tử cung tiến triển nặng sẽ ra sao,complication,0
+Ai có nguy cơ cao bị vô kinh,riskfactor,0
+Dấu hiệu viêm nội mạc tử cung,symptom,0
+Viêm nội mạc tử cung có dấu hiệu gì?,symptom,0
+Làm sao để biết bị viêm nội mạc tử cung?,symptom,0
+sẩy thai: thông tin quan trọng,detail,0
+Cần lưu ý những gì khi bị sẩy thai?,detail,0
+Những thông tin quan trọng cần biết khi bị sẩy thai là gì?,detail,0
+Mô tả chi tiết về tiểu không kiểm soát,detail,0
+"Tiểu không kiểm soát là gì, mô tả cụ thể?",detail,0
+Tiểu không kiểm soát nghĩa là sao?,detail,0
+"Nguyên nhân, triệu chứng và điều trị loạn khuẩn âm đạo",symptom|treatment|cause,0
+u nang buồng trứng phản ánh tình trạng bệnh lý nào,disease,0
+rong kinh được điều trị ra sao,treatment,0
+lạc nội mạc tử cung liên quan đến chủ đề gì,topic,0
+Định nghĩa và đối tượng nguy cơ của thống kinh,definition|population,0
+nhiễm HPV thường gặp trong bệnh gì,disease,0
+Vì sao mắc loạn khuẩn âm đạo và có triệu chứng gì,symptom|cause,0
+Loạn khuẩn âm đạo xuất hiện do đâu và có những biểu hiện như thế nào?,symptom|cause,0
+Những dấu hiệu của loạn khuẩn âm đạo là gì và tại sao lại mắc phải?,symptom|cause,0
+Triệu chứng và cách điều trị thai ngoài tử cung,symptom|treatment,0
+Thai ngoài tử cung có triệu chứng và cách điều trị như thế nào?,symptom|treatment,0
+"Khi bị thai ngoài tử cung, cần làm gì để điều trị?",symptom|treatment,0
+Người nào có nguy cơ cao bị ung thư nội mạc tử cung,riskfactor,0
+Ai có nguy cơ cao bị ung thư nội mạc tử cung?,riskfactor,0
+Những người nào có khả năng cao mắc ung thư nội mạc tử cung?,riskfactor,0
+Hậu quả nếu bị nhiễm nấm âm đạo,complication,0
+Nhiễm nấm âm đạo có gây ra những hậu quả gì không?,complication,0
+Nếu bị nấm âm đạo thì sẽ ảnh hưởng ra sao?,complication,0
+khó chịu khi tiểu thường gặp trong bệnh gì,disease,0
+tiểu không kiểm soát là dấu hiệu của bệnh nào,disease,0
+Lời khuyên và phương pháp điều trị nhiễm nấm âm đạo,advice|treatment,0
+Làm sao để phòng ngừa và điều trị nhiễm nấm ở vùng kín?,advice|treatment,0
+Nhiễm nấm âm đạo phải làm gì?,advice|treatment,0
+Mô tả kỹ hơn sẩy thai,detail,0
+Sẩy thai cụ thể là như thế nào?,detail,0
+Mô tả cụ thể hơn về quá trình sẩy thai?,detail,0
+Các thể thai ngoài tử cung và triệu chứng đi kèm,subdisease|symptom,0
+Chế độ sinh hoạt nào giúp phòng tránh tiểu không kiểm soát,prevention,0
+sẩy thai thường gặp trong bệnh gì,disease,0
+Khi thai ngoài tử cung thì nên làm gì,advice,0
+Phát hiện thai ngoài tử cung thì phải làm gì tiếp theo?,advice,0
+Khi biết mình bị thai ngoài tử cung thì cần phải làm gì?,advice,0
+bốc hỏa thuộc bệnh nào,disease,0
+Bốc hỏa là bệnh gì?,disease,0
+Hiện tượng bốc hỏa thuộc về bệnh gì?,disease,0
+Vì sao mắc rong kinh và có triệu chứng gì,symptom|cause,0
+Bác sĩ thường điều trị nhiễm nấm âm đạo bằng cách nào,treatment,0
+u nang buồng trứng: vì sao bị và thường gặp ở ai,cause|population,0
+sẩy thai phản ánh tình trạng bệnh lý nào,disease,0
+Định nghĩa mãn kinh,definition,0
+Mãn kinh được định nghĩa như thế nào?,definition,0
+Thế nào được gọi là mãn kinh?,definition,0
+Điều trị loạn khuẩn âm đạo có cần phẫu thuật không,treatment,0
+Phải phẫu thuật khi bị loạn khuẩn âm đạo không?,treatment,0
+Điều trị loạn khuẩn âm đạo có cần phải phẫu thuật không?,treatment,0
+Ai cần đi khám sớm vì nguy cơ viêm âm đạo,riskfactor,0
+Những ai cần đi khám sớm để tránh viêm âm đạo?,riskfactor,0
+Ai dễ mắc viêm âm đạo và cần đi khám sớm?,riskfactor,0
+nhiễm HPV có dấu hiệu ban đầu ra sao,symptom,0
+Nhiễm HPV có dấu hiệu ban đầu gì?,symptom,0
+Dấu hiệu đầu tiên của nhiễm HPV là gì?,symptom,0
+sinh non bao gồm những gì,detail,0
+Sinh non có những dấu hiệu nào?,detail,0
+Sinh non gồm những trường hợp nào?,detail,0
+Lối sống nào làm tăng nguy cơ viêm niệu đạo,riskfactor,0
+Tại sao bác sĩ lại quan tâm đến hiện tượng vô kinh?,riskfactor,0
+Những thói quen nào khiến tôi dễ bị viêm niệu đạo?,riskfactor,0
+Ai có nguy cơ cao bị mãn kinh,riskfactor,0
+Phân nhóm bệnh hội chứng buồng trứng đa nang,subdisease,0
+mãn kinh: biến chứng và hướng điều trị,treatment|complication,0
+Những biến chứng và cách điều trị khi bước vào giai đoạn mãn kinh,treatment|complication,0
+Hướng dẫn về các biến chứng và phương pháp điều trị trong thời kỳ mãn kinh,treatment|complication,0
+Điều trị hội chứng buồng trứng đa nang và các biến chứng có thể gặp,treatment|complication,0
+Phương pháp điều trị hội chứng buồng trứng đa nang và các biến chứng có thể xuất hiện?,treatment|complication,0
+Những biến chứng có thể gặp phải khi điều trị hội chứng buồng trứng đa nang?,treatment|complication,0
+nhiễm HPV có làm tăng nguy cơ tử vong không,complication,0
+Hậu quả nếu bị thai lưu,complication,0
+Thai lưu có những hậu quả gì?,complication,0
+Biểu hiện và tác hại của thai lưu?,complication,0
+khô âm đạo thường gặp trong bệnh gì,disease,0
+Điều gì gây ra nhiễm nấm âm đạo,cause,0
+Nhiễm nấm âm đạo do nguyên nhân gì?,cause,0
+Tại sao lại bị nhiễm nấm âm đạo?,cause,0
+Nguyên nhân phổ biến nhất của viêm âm đạo,cause,0
+Viêm âm đạo thường do nguyên nhân nào?,cause,0
+Nguyên nhân nào gây viêm âm đạo nhiều nhất?,cause,0
+lạc nội mạc tử cung: thông tin quan trọng,detail,0
+Cần biết những thông tin quan trọng nào về lạc nội mạc tử cung?,detail,0
+Những điểm cần lưu ý quan trọng khi nói về lạc nội mạc tử cung là gì?,detail,0
+Định nghĩa và đối tượng nguy cơ của tiểu không kiểm soát,definition|population,0
+Tiểu không kiểm soát được định nghĩa như thế nào và ai là đối tượng có nguy cơ cao?,definition|population,0
+Ai là người có nguy cơ cao mắc tiểu không kiểm soát và thuật ngữ này được giải thích như thế nào?,definition|population,0
+Bạn hiểu thế nào về hội chứng buồng trứng đa nang,definition,0
+Hội chứng buồng trứng đa nang là gì vậy?,definition,0
+Triệu chứng và cách điều trị hội chứng buồng trứng đa nang ra sao?,definition,0
+đau bụng kinh dữ dội có thể do bệnh gì gây ra,disease,0
+Đau bụng kinh dữ dội do bệnh gì?,disease,0
+Nguyên nhân gây đau bụng kinh dữ dội là gì?,disease,0
+Vì sao bị thai lưu,cause,0
+Tại sao lại bị thai lưu?,cause,0
+Nguyên nhân nào gây ra thai lưu?,cause,0
+Khái niệm cơ bản về viêm âm đạo,definition,0
+Viêm âm đạo là gì?,definition,0
+Giải thích về viêm âm đạo?,definition,0
+Triệu chứng và cách điều trị viêm buồng trứng,symptom|treatment,0
+Viêm buồng trứng có triệu chứng và cách điều trị như thế nào?,symptom|treatment,0
+Cách điều trị viêm buồng trứng là gì? Có triệu chứng gì không?,symptom|treatment,0
+Đối tượng nào cần lưu ý về loạn khuẩn âm đạo,population,0
+Phân loại u nang buồng trứng cùng dấu hiệu nhận biết,subdisease|symptom,0
+hội chứng buồng trứng đa nang nếu không chữa có nguy hiểm không,complication,0
+Không chữa buồng trứng đa nang có bị gì không?,complication,0
+Hội chứng buồng trứng đa nang nếu không chữa sẽ ra sao?,complication,0
+Làm thế nào để ngừa lạc nội mạc tử cung,prevention,0
+Cách nào ngừa lạc nội mạc tử cung hiệu quả?,prevention,0
+Làm sao để prevent lạc nội mạc tử cung?,prevention,0
+sinh non có gây di chứng gì không,complication,0
+Sinh non có để lại di chứng gì không?,complication,0
+Sinh non có để lại hậu quả gì?,complication,0
+thống kinh: thông tin quan trọng,detail,0
+Bạn hiểu thế nào về viêm niệu đạo,definition,0
+Viêm niệu đạo là gì?,definition,0
+Bạn có thể giải thích về viêm niệu đạo không?,definition,0
+hội chứng buồng trứng đa nang có thường gặp ở trẻ em không,population,0
+Rủi ro lâu dài của nhiễm nấm âm đạo,complication,0
+"Nếu gặp phải thống kinh trong quá trình mang thai, cần nắm rõ những dấu hiệu nào và biện pháp xử lý thế nào?",complication,0
+Những hậu quả kéo dài do nhiễm nấm âm đạo là gì?,complication,0
+Nên làm gì khi có ung thư nội mạc tử cung,advice,0
+"Nếu bị ung thư nội mạc tử cung, nên làm gì để điều trị?",advice,0
+"Khi phát hiện ung thư nội mạc tử cung, biện pháp cần thực hiện là gì?",advice,0
+đa kinh thường gặp ở nam hay nữ,population,0
+Yếu tố nguy cơ của ung thư buồng trứng,riskfactor,0
+Ứng dụng của ung thư cổ tử cung trong điều trị,application,0
+Triệu chứng đặc trưng của viêm nội mạc tử cung,symptom,0
+Viêm nội mạc tử cung có triệu chứng gì?,symptom,0
+Các triệu chứng đặc trưng của viêm nội mạc tử cung là gì?,symptom,0
+sinh non phổ biến ở phụ nữ sau sinh không,population,0
+Lý do khiến dễ bị viêm đường tiết niệu,cause,0
+Trong thống kinh thì có nội dung gì,topic,0
+Phân nhóm bệnh đa kinh,subdisease,0
+Ai có khả năng mắc tiền mãn kinh cao nhất,population,0
+Những ai dễ mắc tiền mãn kinh nhất?,population,0
+Tiền mãn kinh thường gặp ở đối tượng nào?,population,0
+Ai dễ bị rong kinh,population,0
+Cách điều trị và những lưu ý quan trọng đối với người mắc viêm vùng chậu là gì?,population,0
+Những đối tượng nào có nguy cơ cao bị rong kinh?,population,0
+Có yếu tố môi trường nào khiến viêm đường tiết niệu không,cause,0
+Hội chứng buồng trứng đa nang có phổ biến ở phụ nữ sau sinh không?,cause,0
+Sau sinh có dễ mắc hội chứng buồng trứng đa nang không?,cause,0
+Ứng dụng của đa kinh trong điều trị,application,0
+Làm sao nhận biết tiền mãn kinh,symptom,0
+Dấu hiệu nhận biết tiền mãn kinh là gì?,symptom,0
+Làm thế nào để biết mình đang bước vào giai đoạn tiền mãn kinh?,symptom,0
+Khái niệm về tiền mãn kinh,definition,0
+Tiền mãn kinh là gì vậy?,definition,0
+Định nghĩa về tiền mãn kinh?,definition,0
+Điều trị tiểu không kiểm soát như thế nào,treatment,0
+Các dấu hiệu nhận biết đa nang buồng trứng,symptom,0
+Đa nang buồng trứng có dấu hiệu gì dễ nhận biết?,symptom,0
+Làm sao để biết mình bị đa nang buồng trứng?,symptom,0
+Hậu quả nếu bị viêm nội mạc tử cung,complication,0
+Viêm nội mạc tử cung có những hậu quả gì?,complication,0
+Nếu bị viêm nội mạc tử cung thì sẽ có những vấn đề gì?,complication,0
+Bác sĩ thường điều trị nhiễm HPV bằng cách nào,treatment,0
+Nếu có ung thư cổ tử cung thì cần kiêng gì,advice,0
+Bệnh ung thư cổ tử cung thì nên kiêng những gì?,advice,0
+Nên kiêng gì nếu bị ung thư cổ tử cung?,advice,0
+đa kinh có mấy thể chính,subdisease,0
+Đa kinh chia thành bao nhiêu thể?,subdisease,0
+Đa kinh có những dạng nào?,subdisease,0
+Trong rong kinh thì có nội dung gì,topic,0
+Vì sao mắc viêm nội mạc tử cung và có triệu chứng gì,symptom|cause,0
+Ai có khả năng mắc đa nang buồng trứng cao nhất,population,0
+Ai dễ mắc đa nang buồng trứng nhất?,population,0
+Nhóm người nào có nguy cơ cao mắc đa nang buồng trứng?,population,0
+Định nghĩa và đối tượng nguy cơ của vô kinh,definition|population,0
+Vô kinh được hiểu như thế nào và những ai có nguy cơ mắc phải?,definition|population,0
+Ai dễ gặp phải tình trạng vô kinh và nó được định nghĩa như nào?,definition|population,0
+Thói quen giúp hạn chế ung thư buồng trứng,prevention,0
+Những thói quen nào giúp hạn chế nguy cơ ung thư buồng trứng?,prevention,0
+Làm thế nào để giảm nguy cơ ung thư buồng trứng?,prevention,0
+Nguyên nhân gây viêm đường tiết niệu,cause,0
+Những lý do khiến đường tiết niệu bị viêm nhiễm là gì?,cause,0
+Điều gì gây ra viêm đường tiết niệu?,cause,0
+Lối sống nào làm tăng nguy cơ viêm cổ tử cung,riskfactor,0
+hội chứng buồng trứng đa nang là gì và ai dễ mắc,definition|population,0
+tiền mãn kinh là biểu hiện của bệnh gì,disease,0
+ra máu sau quan hệ phản ánh tình trạng bệnh lý nào,disease,0
+Những khía cạnh cần lưu ý về thống kinh,detail,0
+Phân nhóm bệnh ung thư cổ tử cung,subdisease,0
+Có những nhóm bệnh ung thư cổ tử cung nào?,subdisease,0
+Ung thư cổ tử cung được chia thành những nhóm bệnh nào?,subdisease,0
+Thông tin thêm về tiểu không kiểm soát,detail,0
+viêm niệu đạo thuộc bệnh nào,disease,0
+Tập Yoga có ảnh hưởng gì đến u nang buồng trứng không?,disease,0
+Viêm niệu đạo thuộc nhóm bệnh gì?,disease,0
+Khi tiểu không kiểm soát thì nên làm gì,advice,0
+"Khi tiểu không kiểm soát, cần làm gì để cải thiện?",advice,0
+spos có cách nào kiểm soát tình trạng tiểu không tự chủ không?,advice,0
+Làm sao để tránh viêm đường tiết niệu,prevention,0
+nhiễm nấm âm đạo là thuật ngữ chỉ điều gì,definition,0
+Nhiễm nấm âm đạo là bệnh gì vậy?,definition,0
+Điều gì được gọi là nhiễm nấm âm đạo?,definition,0
+Ai dễ bị ung thư buồng trứng,population,0
+Những ai có nguy cơ cao mắc ung thư buồng trứng?,population,0
+thống kinh xuất hiện từ yếu tố nào,cause,0
+Thống kinh xuất hiện do yếu tố nào?,cause,0
+Những yếu tố nào gây ra thống kinh?,cause,0
+Triệu chứng và nguyên nhân của u nang buồng trứng,symptom|cause,0
+U nang buồng trứng thường có triệu chứng gì?,symptom|cause,0
+Vì sao lại bị u nang buồng trứng?,symptom|cause,0
+sinh non đề cập đến vấn đề gì,topic,0
+Mô tả kỹ hơn thai ngoài tử cung,detail,0
+Dấu hiệu của nhiễm HPV và chữa thế nào,symptom|treatment,0
+Dấu hiệu của nhiễm HPV là gì và cách chữa trị ra sao?,symptom|treatment,0
+Có những triệu chứng nào của nhiễm HPV và phương pháp điều trị như thế nào?,symptom|treatment,0
+Tại sao nhiều người mắc thống kinh,cause,0
+Tại sao nhiều người bị thống kinh?,cause,0
+Thống kinh thường gặp ở ai?,cause,0
+tiền mãn kinh phổ biến ở phụ nữ sau sinh không,population,0
+Tiền mãn kinh có thường gặp ở phụ nữ sau khi sinh không?,population,0
+Phụ nữ sau sinh có dễ bị tiền mãn kinh không?,population,0
+Định nghĩa và đối tượng nguy cơ của sinh non,definition|population,0
+Biểu hiện khi mắc vô kinh,symptom,0
+Vô kinh có dấu hiệu gì?,symptom,0
+Biểu hiện của vô kinh là gì?,symptom,0
+Chi tiết quan trọng về viêm buồng trứng,detail,0
+Đối tượng nào thường mắc hội chứng buồng trứng đa nang,population,0
+Ai thường hay bị buồng trứng đa nang?,population,0
+Hội chứng buồng trứng đa nang thường gặp ở đối tượng nào?,population,0
+Nhóm tuổi nào dễ mắc đa nang buồng trứng,population,0
+Độ tuổi nào dễ mắc đa nang buồng trứng?,population,0
+Đa nang buồng trứng thường gặp ở nhóm tuổi nào?,population,0
+Ai dễ bị viêm niệu đạo,population,0
+Những ai dễ bị viêm niệu đạo?,population,0
+Các dấu hiệu nhận biết ung thư buồng trứng,symptom,0
+Những dấu hiệu nào cho thấy bị ung thư buồng trứng?,symptom,0
+Làm sao nhận biết được ung thư buồng trứng?,symptom,0
+đi tiểu nhiều lần là dấu hiệu của bệnh nào,disease,0
+Cách chữa viêm nội mạc tử cung là gì,treatment,0
+Những phân nhóm đặc trưng của viêm niệu đạo,subdisease,0
+Phân nhóm nào đặc trưng cho viêm niệu đạo?,subdisease,0
+Viêm niệu đạo có những loại đặc trưng nào?,subdisease,0
+Vai trò của đa kinh trong y học,application,0
+thai ngoài tử cung liên quan tới bệnh nào,disease,0
+tiểu không kiểm soát có làm tăng nguy cơ tử vong không,complication,0
+Tiểu không kiểm soát có nguy hiểm đến tính mạng không?,complication,0
+Tình trạng tiểu không kiểm soát có gây nguy cơ tử vong?,complication,0
+Bác sĩ thường khuyên gì cho ung thư cổ tử cung,advice,0
+Bác sĩ thường đưa ra những lời khuyên gì cho người bị ung thư cổ tử cung?,advice,0
+Những kiến nghị y tế nào thường được bác sĩ đưa ra cho bệnh nhân ung thư cổ tử cung?,advice,0
+Khái niệm cơ bản về đau bụng kinh,definition,0
+Biến chứng của ung thư cổ tử cung,complication,0
+Ung thư cổ tử cung có những biến chứng nguy hiểm không?,complication,0
+Biến chứng của ung thư cổ tử cung thường gặp là gì?,complication,0
+Điều trị ung thư cổ tử cung như thế nào,treatment,0
+Cách chữa tiền mãn kinh là gì,treatment,0
+Các thể mãn kinh và triệu chứng đi kèm,subdisease|symptom,0
+Các dấu hiệu và triệu chứng của giai đoạn mãn kinh là gì?,subdisease|symptom,0
+"Khi mãn kinh, phụ nữ thường gặp những triệu chứng nào?",subdisease|symptom,0
+sẩy thai có mấy thể chính,subdisease,0
+Sẩy thai có bao nhiêu thể chính?,subdisease,0
+Các loại sẩy thai thường gặp là gì?,subdisease,0
+Điều trị sẩy thai có cần phẫu thuật không,treatment,0
+Điều trị sẩy thai có cần phải phẫu thuật không?,treatment,0
+Có cần phẫu thuật trong việc điều trị sẩy thai không?,treatment,0
+Phân loại u xơ tử cung,subdisease,0
+Những điều cần biết về nhiễm HPV,detail,0
+Những điều cần biết về virus HPV là gì?,detail,0
+HPV lây nhiễm như thế nào và cách phòng ngừa?,detail,0
+nhiễm HPV được áp dụng để làm gì,application,0
+Nếu bị bốc hỏa thì có thể đang mắc bệnh gì,disease,0
+Khái niệm cơ bản về hội chứng buồng trứng đa nang,definition,0
+Hội chứng buồng trứng đa nang là gì?,definition,0
+Định nghĩa của hội chứng buồng trứng đa nang?,definition,0
+Yếu tố nguy cơ của sinh non,riskfactor,0
+Những yếu tố nào có thể dẫn đến sinh non?,riskfactor,0
+Liệt kê các yếu tố nguy cơ khiến phụ nữ sinh non?,riskfactor,0
+viêm niệu đạo thường gặp ở lứa tuổi nào,population,0
+Viêm niệu đạo hay gặp ở độ tuổi nào?,population,0
+Độ tuổi nào dễ bị viêm niệu đạo nhất?,population,0
+Kể tên các dạng đa kinh,subdisease,0
+Các dạng đa kinh là gì?,subdisease,0
+Đa kinh có hình thức nào?,subdisease,0
+Những điều cần tránh khi có viêm niệu đạo,advice,0
+Bác sĩ thường điều trị viêm buồng trứng bằng cách nào,treatment,0
+đa nang buồng trứng có thường gặp ở trẻ em không,population,0
+Cách chữa đau bụng kinh khi bị huyết áp cao thế nào?,population,0
+đau bụng kinh có dấu hiệu ban đầu ra sao,symptom,0
+Khám sức khỏe định kỳ có kiểm tra tiểu không kiểm soát không?,symptom,0
+Đau bụng kinh có dấu hiệu đầu tiên như thế nào?,symptom,0
+Vì sao mắc ung thư nội mạc tử cung và có triệu chứng gì,symptom|cause,0
+Mắc ung thư nội mạc tử cung vì lý do gì và dấu hiệu thế nào?,symptom|cause,0
+Ung thư nội mạc tử cung có triệu chứng gì và nguyên nhân do đâu?,symptom|cause,0
+Khái niệm cơ bản về loạn khuẩn âm đạo,definition,0
+Loạn khuẩn âm đạo thường gặp ở ai?,definition,0
+Bà bầu ba tháng cuối dễ bị loạn khuẩn âm đạo không?,definition,0
+thai ngoài tử cung phản ánh tình trạng bệnh lý nào,disease,0
+Thói quen nào dễ gây sẩy thai,riskfactor,0
+đau bụng kinh dữ dội liên quan tới bệnh nào,disease,0
+Đau bụng kinh dữ dội có thể do bệnh gì?,disease,0
+Bệnh gì có thể gây đau bụng kinh dữ dội?,disease,0
+Nhóm tuổi nào dễ mắc viêm cổ tử cung,population,0
+Độ tuổi nào thường gặp viêm cổ tử cung?,population,0
+Viêm cổ tử cung hay gặp nhất ở nhóm tuổi nào?,population,0
+Thông tin thêm về sẩy thai,detail,0
+Bạn có thể chia sẻ thêm thông tin về sẩy thai?,detail,0
+Đâu là những thông tin bổ sung cần biết về hiện tượng sẩy thai?,detail,0
+Khi viêm niệu đạo thì nên đi khám ngay không,advice,0
+Viêm niệu đạo có cần đi khám ngay không?,advice,0
+Nên đi khám ngay khi bị viêm niệu đạo?,advice,0
+Điều gì gây ra nhiễm HPV,cause,0
+HPV lây nhiễm do nguyên nhân gì?,cause,0
+HPV do gì gây ra thế?,cause,0
+Yếu tố nguy cơ và cách phòng tránh loạn khuẩn âm đạo,riskfactor|prevention,0
+Nhóm tuổi nào dễ mắc viêm niệu đạo,population,0
+Tuổi nào dễ bị viêm niệu đạo nhất?,population,0
+Nhóm tuổi nào thường mắc viêm niệu đạo?,population,0
+đi tiểu nhiều lần là bệnh gì,disease,0
+vô kinh có mấy thể chính,subdisease,0
+Vô kinh có bao nhiêu thể?,subdisease,0
+Vai trò của mãn kinh trong y học,application,0
+Có triệu chứng tiềm ẩn nào của đa kinh không,symptom,0
+Đa kinh có những triệu chứng tiềm ẩn nào không?,symptom,0
+Những triệu chứng tiềm ẩn của đa kinh là gì?,symptom,0
+"Nguyên nhân, triệu chứng và điều trị sẩy thai",symptom|treatment|cause,0
+tiểu không kiểm soát bao gồm những gì,detail,0
+Tiểu không kiểm soát bao gồm những dạng nào?,detail,0
+Những tình trạng nào được gọi là tiểu không kiểm soát?,detail,0
+sẩy thai phổ biến ở phụ nữ sau sinh không,population,0
+Sẩy thai có phổ biến ở phụ nữ sau sinh không?,population,0
+Phụ nữ sau sinh có dễ bị sẩy thai không?,population,0
+Điều trị lạc nội mạc tử cung và các biến chứng có thể gặp,treatment|complication,0
+Các biện pháp điều trị lạc nội mạc tử cung và những biến chứng thường gặp?,treatment|complication,0
+Lạc nội mạc tử cung có thể được điều trị bằng cách nào và gặp phải những biến chứng gì?,treatment|complication,0
+Bác sĩ thường khuyên gì cho ung thư buồng trứng,advice,0
+Phân nhóm bệnh rong kinh,subdisease,0
+Bệnh thai lưu có thể dẫn đến vô sinh hoặc ung thư không,complication,0
+Chế độ sinh hoạt nào giúp phòng tránh đa kinh,prevention,0
+Làm sao để tránh tình trạng đa kinh?,prevention,0
+Những thói quen sinh hoạt nào giúp phòng ngừa đa kinh?,prevention,0
+viêm nội mạc tử cung thường gặp ở nam hay nữ,population,0
+Viêm nội mạc tử cung thường gặp ở giới nào?,population,0
+Viêm nội mạc tử cung gặp nhiều ở nam hay nữ?,population,0
+thai lưu có làm tăng nguy cơ tử vong không,complication,0
+Thai lưu có nguy hiểm đến tính mạng không?,complication,0
+Thai lưu có gây tử vong không?,complication,0
+đa kinh: vì sao bị và thường gặp ở ai,cause|population,0
+"Nguyên nhân, triệu chứng và điều trị đa kinh",symptom|treatment|cause,0
+Nếu bị chảy máu âm đạo bất thường thì có thể đang mắc bệnh gì,disease,0
+Thông tin thêm về viêm âm đạo,detail,0
+Viêm âm đạo là bệnh gì?,detail,0
+Cần biết thêm gì về viêm âm đạo?,detail,0
+Lối sống nào làm tăng nguy cơ thai ngoài tử cung,riskfactor,0
+Nguyên nhân sâu xa dẫn tới sinh non,cause,0
+Nguyên nhân sâu xa nào dẫn đến sinh non?,cause,0
+Sinh non do nguyên nhân nào gây ra?,cause,0
+Bệnh mãn kinh chia thành những thể nào,subdisease,0
+Thông tin về tiểu không kiểm soát,topic,0
+Yếu tố làm tăng khả năng mắc vô kinh,riskfactor,0
+Biểu hiện khi mắc đau bụng kinh,symptom,0
+Đau bụng kinh thường có biểu hiện như thế nào?,symptom,0
+"Khi bị đau bụng kinh, cơ thể sẽ có những dấu hiệu nào?",symptom,0
+Bác sĩ thường điều trị u nang buồng trứng bằng cách nào,treatment,0
+Người nào có nguy cơ cao bị sinh non,riskfactor,0
+Những người nào có nguy cơ cao bị sinh non?,riskfactor,0
+Ai có khả năng sinh non cao?,riskfactor,0
+Có thuốc nào dùng cho lạc nội mạc tử cung,treatment,0
+Có thuốc gì chữa lạc nội mạc tử cung không?,treatment,0
+Điều trị lạc nội mạc tử cung bằng thuốc thế nào?,treatment,0
+Phân loại viêm cổ tử cung,subdisease,0
+Viêm cổ tử cung có mấy loại?,subdisease,0
+Các loại viêm cổ tử cung phân biệt ra sao?,subdisease,0
+Thực phẩm nào giúp ngừa sẩy thai,prevention,0
+Phác đồ cho viêm cổ tử cung,treatment,0
+Điều trị viêm cổ tử cung thế nào?,treatment,0
+Phác đồ điều trị viêm cổ tử cung ra sao?,treatment,0
+đa nang buồng trứng được điều trị ra sao,treatment,0
+nhiễm HPV phổ biến ở phụ nữ sau sinh không,population,0
+Nhiễm HPV có phổ biến ở phụ nữ sau khi sinh không?,population,0
+Phụ nữ sau sinh có thường bị nhiễm HPV không?,population,0
+Phác đồ cho thai ngoài tử cung,treatment,0
+Phác đồ điều trị thai ngoài tử cung là gì?,treatment,0
+Cách điều trị thai ngoài tử cung ra sao?,treatment,0
+thai ngoài tử cung là thuật ngữ chỉ điều gì,definition,0
+Thai ngoài tử cung có nghĩa là gì?,definition,0
+Thuật ngữ thai ngoài tử cung chỉ điều gì?,definition,0
+Ai cần đi khám sớm vì nguy cơ loạn khuẩn âm đạo,riskfactor,0
+Những ai cần đi khám sớm để đề phòng nguy cơ loạn khuẩn âm đạo?,riskfactor,0
+Ai nên đi khám sớm vì nguy cơ mắc loạn khuẩn âm đạo?,riskfactor,0
+Khi tiểu không kiểm soát thì cần lưu ý gì,advice,0
+Khi bị tiểu không kiểm soát cần chú ý những gì?,advice,0
+Có cách nào khắc phục tình trạng tiểu không kiểm soát không?,advice,0
+Phác đồ cho viêm âm đạo,treatment,0
+Cách điều trị viêm âm đạo như thế nào?,treatment,0
+Phác đồ điều trị viêm âm đạo ra sao?,treatment,0
+Làm sao nhận biết viêm nội mạc tử cung,symptom,0
+Các dấu hiệu nhận biết viêm nội mạc tử cung?,symptom,0
+Làm sao để biết mình bị viêm nội mạc tử cung?,symptom,0
+ung thư buồng trứng thường gặp trong bệnh gì,disease,0
+Nguyên nhân gây thai lưu,cause,0
+Nguyên nhân nào gây thai lưu?,cause,0
+Tại sao lại có thai lưu?,cause,0
+Phân loại ung thư cổ tử cung,subdisease,0
+lạc nội mạc tử cung bao gồm những gì,detail,0
+trễ kinh nhiều ngày có thể do bệnh gì gây ra,disease,0
+Trễ kinh nhiều ngày có thể vì bệnh gì?,disease,0
+Trễ kinh lâu ngày do mắc bệnh gì?,disease,0
+Vì sao mắc u nang buồng trứng và có triệu chứng gì,symptom|cause,0
+Dấu hiệu ung thư cổ tử cung,symptom,0
+Dấu hiệu nào cần chú ý để phát hiện ung thư cổ tử cung?,symptom,0
+Ung thư cổ tử cung có dấu hiệu gì?,symptom,0
+Giải thích Siêu âm nâng cao,subtopic,0
+Điều trị sinh non có cần phẫu thuật không,treatment,0
+Sinh non phải phẫu thuật không?,treatment,0
+Điều trị sinh non có cần mổ không?,treatment,0
+viêm buồng trứng: thông tin quan trọng,detail,0
+Viêm buồng trứng cần lưu ý những gì?,detail,0
+Thông tin cần biết về viêm buồng trứng là gì?,detail,0
+viêm buồng trứng là gì và ai dễ mắc,definition|population,0
+Viêm buồng trứng là bệnh gì? Ai dễ mắc phải?,definition|population,0
+Ai dễ bị viêm buồng trứng? Nguyên nhân do đâu?,definition|population,0
+Tóm tắt u xơ tử cung,definition,0
+tiểu không kiểm soát là bệnh gì,disease,0
+viêm buồng trứng liên quan đến chủ đề gì,topic,0
+Vai trò của tiền mãn kinh trong y học,application,0
+Triệu chứng và nguyên nhân của ung thư buồng trứng,symptom|cause,0
+đa kinh gồm các nhóm nào,subdisease,0
+Đa kinh bao gồm những nhóm nào?,subdisease,0
+Các nhóm của đa kinh là gì?,subdisease,0
+viêm vùng chậu là bệnh gì,disease,0
+thống kinh có mấy thể chính,subdisease,0
+Khi viêm cổ tử cung thì nên làm gì,advice,0
+"Nếu bị viêm cổ tử cung, bạn nên thực hiện những bước nào?",advice,0
+Điều gì nên làm khi phát hiện bị viêm cổ tử cung?,advice,0
+sinh non có làm tăng nguy cơ tử vong không,complication,0
+Bé sinh non dễ bị tử vong hơn không?,complication,0
+Sinh non có nguy hiểm không?,complication,0
+Làm thế nào để ngừa thống kinh,prevention,0
+Có những biện pháp nào để phòng ngừa thống kinh?,prevention,0
+Làm sao để giảm thiểu nguy cơ bị thống kinh?,prevention,0
+Nguyên nhân phổ biến nhất của thống kinh,cause,0
+Thống kinh thường do nguyên nhân nào gây ra nhiều nhất?,cause,0
+Nguyên nhân nào phổ biến nhất dẫn đến thống kinh?,cause,0
+Bệnh hội chứng buồng trứng đa nang có thể dẫn đến vô sinh hoặc ung thư không,complication,0
+sinh non được sử dụng trong trường hợp nào,application,0
+Làm sao nhận biết viêm âm đạo,symptom,0
+Có những dấu hiệu nào để nhận biết viêm âm đạo?,symptom,0
+Làm thế nào để nhận biết tình trạng viêm âm đạo?,symptom,0
+Khái niệm về viêm âm đạo,definition,0
+Giải thích về bệnh viêm âm đạo?,definition,0
+Viêm âm đạo là gì?,definition,0
+Triệu chứng và cách điều trị sẩy thai,symptom|treatment,0
+Nguyên nhân sâu xa dẫn tới ung thư cổ tử cung,cause,0
+Các yếu tố gốc gây ra ung thư cổ tử cung,cause,0
+Những nguyên nhân sâu xa dẫn đến ung thư cổ tử cung,cause,0
+Làm sao để phòng ngừa viêm đường tiết niệu và ai dễ mắc,riskfactor|prevention,0
+Các phương pháp chữa viêm niệu đạo,treatment,0
+Chủ đề thống kinh là gì,topic,0
+Phân loại thai ngoài tử cung,subdisease,0
+Có những loại thai ngoài tử cung nào?,subdisease,0
+Thai ngoài tử cung được phân biệt như thế nào?,subdisease,0
+Các phương pháp chữa ung thư cổ tử cung,treatment,0
+Trong viêm buồng trứng thì có nội dung gì,topic,0
+ra máu sau quan hệ có thể do bệnh gì gây ra,disease,0
+Tại sao lại ra máu sau khi quan hệ?,disease,0
+Ra máu sau khi quan hệ có sao không?,disease,0
+thai lưu có nghĩa là gì trong y học,definition,0
+Thai lưu là gì vậy?,definition,0
+Khi nào được gọi là thai lưu?,definition,0
+Bạn hiểu thế nào về tiền mãn kinh,definition,0
+Tiền mãn kinh có nghĩa là gì?,definition,0
+Bạn có thể giải thích về tiền mãn kinh không?,definition,0
+Chủ đề sinh non là gì,topic,0
+Sinh non là gì và có nguy hiểm không?,topic,0
+Nguyên nhân và cách phòng ngừa sinh non là gì?,topic,0
+Các dấu hiệu nhận biết thai ngoài tử cung,symptom,0
+Những dấu hiệu nào giúp nhận biết thai ngoài tử cung?,symptom,0
+Làm sao để biết mình bị thai ngoài tử cung?,symptom,0
+Bệnh tiền mãn kinh chia thành những thể nào,subdisease,0
+Bệnh tiền mãn kinh được phân loại thành những thể nào?,subdisease,0
+Có những dạng nào của bệnh tiền mãn kinh?,subdisease,0
+Định nghĩa u xơ tử cung,definition,0
+U xơ tử cung được định nghĩa như thế nào?,definition,0
+Hãy giải thích về u xơ tử cung?,definition,0
+Nên làm gì khi có đau bụng kinh,advice,0
+Nên xử lý ra sao khi bị đau bụng kinh?,advice,0
+"Khi gặp phải đau bụng kinh, cần làm gì để giảm nhẹ?",advice,0
+Làm sao để phòng ngừa thai lưu và ai dễ mắc,riskfactor|prevention,0
+Làm gì để tránh thai lưu?,riskfactor|prevention,0
+Ai dễ gặp phải thai lưu?,riskfactor|prevention,0
+đa nang buồng trứng liên quan tới bệnh nào,disease,0
+Đa nang buồng trứng thường đi kèm bệnh gì?,disease,0
+Những bệnh lý nào có liên quan đến đa nang buồng trứng?,disease,0
+Có vaccine hoặc thuốc dự phòng viêm vùng chậu không,prevention,0
+Có vaccine hoặc thuốc nào phòng ngừa viêm vùng chậu không?,prevention,0
+Có biện pháp nào để dự phòng viêm vùng chậu không?,prevention,0
+đau khi quan hệ tình dục có thể do bệnh gì gây ra,disease,0
+Cung cấp thêm thông tin về ung thư buồng trứng,detail,0
+Ung thư buồng trứng có những biểu hiện gì?,detail,0
+Cần biết thêm về ung thư buồng trứng như thế nào?,detail,0
+Nguyên nhân phổ biến nhất của nhiễm nấm âm đạo,cause,0
+lạc nội mạc tử cung có làm tăng nguy cơ tử vong không,complication,0
+Lạc nội mạc tử cung có nguy hiểm không?,complication,0
+Lạc nội mạc tử cung có ảnh hưởng đến tính mạng không?,complication,0
+thống kinh là bệnh gì,disease,0
+ung thư buồng trứng có thể do bệnh gì gây ra,disease,0
+Thói quen nào dễ gây hội chứng buồng trứng đa nang,riskfactor,0
+Ai có khả năng mắc ung thư buồng trứng cao nhất,population,0
+viêm đường tiết niệu là gì và ai dễ mắc,definition|population,0
+Viêm đường tiết niệu là bệnh gì? Ai thường hay mắc?,definition|population,0
+Ai dễ bị viêm đường tiết niệu và bệnh này là gì?,definition|population,0
+Yếu tố nguy cơ của rong kinh,riskfactor,0
+Bạn hiểu thế nào về sinh non,definition,0
+Sinh non là gì?,definition,0
+Thế nào là sinh non?,definition,0
+u nang buồng trứng liên quan tới bệnh nào,disease,0
+đau bụng kinh thường được áp dụng ra sao trong điều trị,application,0
+đa nang buồng trứng là gì,definition,0
+Đa nang buồng trứng là bệnh gì?,definition,0
+Đa nang buồng trứng có nguy hiểm không?,definition,0
+Nhóm tuổi nào dễ mắc thai ngoài tử cung,population,0
+Thai ngoài tử cung thường gặp ở độ tuổi nào?,population,0
+Độ tuổi nào có nguy cơ cao mắc thai ngoài tử cung?,population,0
+Đối tượng nào cần lưu ý về viêm âm đạo,population,0
+Ai cần lưu ý về viêm âm đạo?,population,0
+Đối tượng nào dễ bị viêm âm đạo?,population,0
+Cách xử lý an toàn khi gặp nhiễm HPV,advice,0
+Người nào có nguy cơ cao bị nhiễm nấm âm đạo,riskfactor,0
+Các thể của sẩy thai,subdisease,0
+sinh non liên quan tới bệnh nào,disease,0
+viêm niệu đạo là dấu hiệu của bệnh nào,disease,0
+Viêm niệu đạo có thể là dấu hiệu của bệnh gì?,disease,0
+Viêm niệu đạo là triệu chứng của bệnh nào?,disease,0
+Khi vô kinh thì nên đi khám ngay không,advice,0
+Tại sao nhiều người mắc nhiễm nấm âm đạo,cause,0
+Vì sao nhiều người bị nhiễm nấm âm đạo?,cause,0
+Tại sao nấm âm đạo dễ bị nhiễm?,cause,0
+đau bụng dưới là dấu hiệu của bệnh nào,disease,0
+Ai dễ bị viêm đường tiết niệu,population,0
+Những ai dễ mắc viêm đường tiết niệu?,population,0
+Ai có nguy cơ cao bị viêm đường tiết niệu?,population,0
+Có triệu chứng tiềm ẩn nào của thai lưu không,symptom,0
+Thai lưu có dấu hiệu tiềm ẩn nào không?,symptom,0
+Dấu hiệu tiềm ẩn của thai lưu là gì?,symptom,0
+Yếu tố làm tăng khả năng mắc sinh non,riskfactor,0
+Những yếu tố nào làm tăng khả năng sinh non?,riskfactor,0
+Những yếu tố nào có thể làm tăng nguy cơ sinh non?,riskfactor,0
+Thói quen giúp hạn chế vô kinh,prevention,0
+Nguyên nhân và đối tượng dễ mắc u xơ tử cung,cause|population,0
+Phân loại tiểu không kiểm soát cùng dấu hiệu nhận biết,subdisease|symptom,0
+Tiểu không kiểm soát có các dạng và dấu hiệu nào?,subdisease|symptom,0
+Phân loại tiểu không kiểm soát và cách nhận biết?,subdisease|symptom,0
+Chi tiết quan trọng về sẩy thai,detail,0
+Thông tin về loạn khuẩn âm đạo,topic,0
+Các thể viêm cổ tử cung và triệu chứng đi kèm,subdisease|symptom,0
+Cách phòng ngừa tiểu không kiểm soát,prevention,0
+Làm sao để kiểm soát tiểu tốt hơn?,prevention,0
+Có cách nào giúp phòng ngừa tiểu không tự chủ?,prevention,0
+viêm cổ tử cung được sử dụng trong trường hợp nào,application,0
+Những khía cạnh cần lưu ý về lạc nội mạc tử cung,detail,0
+Lạc nội mạc tử cung cần lưu ý những điểm nào?,detail,0
+Cần chú ý gì về lạc nội mạc tử cung?,detail,0
+viêm vùng chậu được điều trị ra sao,treatment,0
+tiền mãn kinh là gì và ai dễ mắc,definition|population,0
+Biến chứng của mãn kinh,complication,0
+Mãn kinh có thể gây ra biến chứng gì?,complication,0
+Các vấn đề sức khỏe thường gặp khi bước vào giai đoạn mãn kinh?,complication,0
+thống kinh liên quan đến chủ đề gì,topic,0
+Khi viêm buồng trứng thì nên làm gì,advice,0
+"Nếu mắc viêm buồng trứng, bạn nên làm gì?",advice,0
+Các biện pháp nên thực hiện khi bị viêm buồng trứng là gì?,advice,0
+thống kinh có dấu hiệu ban đầu ra sao,symptom,0
+Thống kinh thường có dấu hiệu ban đầu ra sao?,symptom,0
+Dấu hiệu đầu tiên của thống kinh là gì?,symptom,0
+vô kinh bao gồm những gì,detail,0
+Vô kinh là gì?,detail,0
+Dấu hiệu vô kinh ra sao?,detail,0
+Nguyên nhân và đối tượng dễ mắc nhiễm nấm âm đạo,cause|population,0
+Định nghĩa đa kinh,definition,0
+Đa kinh là gì?,definition,0
+Định nghĩa của đa kinh là thế nào?,definition,0
+Nguyên nhân gây nhiễm nấm âm đạo,cause,0
+Nguyên nhân nào gây nhiễm nấm âm đạo?,cause,0
+Tại sao lại bị nhiễm nấm âm đạo?,cause,0
+Khi bị ung thư nội mạc tử cung nên làm gì và chữa thế nào,advice|treatment,0
+Yếu tố làm tăng khả năng mắc lạc nội mạc tử cung,riskfactor,0
+Những yếu tố nào dễ dẫn đến lạc nội mạc tử cung?,riskfactor,0
+Điều gì làm tăng khả năng mắc lạc nội mạc tử cung?,riskfactor,0
+đa nang buồng trứng là dấu hiệu của bệnh nào,disease,0
+Đa nang buồng trứng có thể do bệnh gì?,disease,0
+Đa nang buồng trứng có phải dấu hiệu của bệnh gì không?,disease,0
+Thông tin về nhiễm HPV,topic,0
+Các dấu hiệu nhận biết u nang buồng trứng,symptom,0
+Làm sao để nhận biết u nang buồng trứng?,symptom,0
+Dấu hiệu nào cho thấy có u nang buồng trứng?,symptom,0
+Chữa thai lưu tại nhà có hiệu quả không,treatment,0
+Có cách nào chữa thai lưu tại nhà hiệu quả không?,treatment,0
+Chữa thai lưu ở nhà được không?,treatment,0
+sinh non thường được áp dụng ra sao trong điều trị,application,0
+Làm sao để tránh viêm niệu đạo,prevention,0
+tiền mãn kinh có làm tăng nguy cơ tử vong không,complication,0
+Tiền mãn kinh có ảnh hưởng đến nguy cơ tử vong không?,complication,0
+Mắc tiền mãn kinh có làm tăng khả năng chết không?,complication,0
+đau rát âm hộ thường gặp trong bệnh gì,disease,0
+Kiến thức về viêm buồng trứng,topic,0
+Viêm buồng trứng có nguy hiểm không?,topic,0
+Viêm buồng trứng thường gặp ở ai và có triệu chứng gì?,topic,0
+Dấu hiệu của sinh non và chữa thế nào,symptom|treatment,0
+Có dấu hiệu nào nhận biết sinh non không?,symptom|treatment,0
+Sinh non có biểu hiện như thế nào và cách điều trị ra sao?,symptom|treatment,0
+Tác dụng thực tiễn của đa nang buồng trứng,application,0
+Những điều cần biết về đa kinh,detail,0
+Cần lưu ý những gì khi mắc đa kinh?,detail,0
+Đa kinh là bệnh gì?,detail,0
+Kể tên các dạng ung thư cổ tử cung,subdisease,0
+Hãy liệt kê các loại ung thư cổ tử cung thường gặp,subdisease,0
+Bạn hãy nêu tên các biến thể của ung thư cổ tử cung,subdisease,0
+viêm cổ tử cung được điều trị ra sao,treatment,0
+Bệnh thai ngoài tử cung chia thành những thể nào,subdisease,0
+Thai ngoài tử cung có những thể nào?,subdisease,0
+Bệnh thai ngoài tử cung gồm những loại gì?,subdisease,0
+Làm sao để phòng ngừa ung thư cổ tử cung và ai dễ mắc,riskfactor|prevention,0
+Cách phòng ngừa viêm cổ tử cung,prevention,0
+Làm thế nào để phòng ngừa viêm cổ tử cung?,prevention,0
+Có cách nào ngăn ngừa viêm cổ tử cung?,prevention,0
+Các thể ung thư nội mạc tử cung và triệu chứng đi kèm,subdisease|symptom,0
+loạn khuẩn âm đạo có mấy thể chính,subdisease,0
+Nhóm tuổi nào dễ mắc lạc nội mạc tử cung,population,0
+Lạc nội mạc tử cung thường gặp ở độ tuổi nào?,population,0
+Độ tuổi nào dễ bị lạc nội mạc tử cung nhất?,population,0
+Yếu tố làm tăng khả năng mắc viêm nội mạc tử cung,riskfactor,0
+hội chứng buồng trứng đa nang phổ biến ở phụ nữ sau sinh không,population,0
+thai lưu: vì sao bị và thường gặp ở ai,cause|population,0
+Những đối tượng nào dễ bị thai lưu và tại sao?,cause|population,0
+Ai thường gặp phải thai lưu và do đâu?,cause|population,0
+Có thuốc nào dùng cho thai ngoài tử cung,treatment,0
+Có loại thuốc nào an toàn để sử dụng trong trường hợp thai ngoài tử cung?,treatment,0
+Các loại thuốc nào có thể dùng để xử lý tình trạng thai ngoài tử cung?,treatment,0
+mãn kinh thuộc chủ đề nào,topic,0
+Điều trị nhiễm nấm âm đạo như thế nào,treatment,0
+viêm niệu đạo có thể do bệnh gì gây ra,disease,0
+Thực phẩm nào giúp ngừa thai ngoài tử cung,prevention,0
+Ăn gì để phòng ngừa thai ngoài tử cung?,prevention,0
+Có loại thực phẩm nào giúp ngừa thai ngoài tử cung không?,prevention,0
+Cách tốt nhất để phòng tránh đau bụng kinh,prevention,0
+Có cách nào hiệu quả để phòng tránh đau bụng kinh?,prevention,0
+Biện pháp nào tốt nhất để giảm đau bụng kinh?,prevention,0
+Có triệu chứng tiềm ẩn nào của ung thư buồng trứng không,symptom,0
+Nếu có nhiễm nấm âm đạo thì cần kiêng gì,advice,0
+u nang buồng trứng có làm tăng nguy cơ tử vong không,complication,0
+mệt mỏi là bệnh gì,disease,0
+Mệt mỏi có phải là một bệnh lý không?,disease,0
+Tình trạng mệt mỏi có được coi là một bệnh không?,disease,0
+Làm sao để tránh tiền mãn kinh,prevention,0
+Nên làm gì khi có viêm cổ tử cung,advice,0
+Thói quen nào dễ gây viêm âm đạo,riskfactor,0
+Khi ung thư buồng trứng thì nên đi khám ngay không,advice,0
+Nếu nghi ngờ ung thư buồng trứng thì cần đi khám ngay không?,advice,0
+Khi nghi ngờ ung thư buồng trứng thì có nên đi khám ngay không?,advice,0
+viêm cổ tử cung có làm tăng nguy cơ tử vong không,complication,0
+Viêm đường tiết niệu có liên quan đến thiếu máu không?,complication,0
+"Khi bị thiếu máu, có dễ bị viêm đường tiết niệu không?",complication,0
+Nếu bị tiểu buốt thì có thể đang mắc bệnh gì,disease,0
+Rủi ro lâu dài của loạn khuẩn âm đạo,complication,0
+Loạn khuẩn âm đạo có nguy cơ gì về sau không?,complication,0
+Rủi ro dài hạn của loạn khuẩn âm đạo là gì?,complication,0
+viêm đường tiết niệu xuất hiện từ yếu tố nào,cause,0
+thống kinh thường gặp ở lứa tuổi nào,population,0
+Thống kinh thường gặp ở độ tuổi nào?,population,0
+Bạn gái bao nhiêu tuổi thì hay bị thống kinh?,population,0
+Khi nào thì biết mình đang mắc sinh non,symptom,0
+Huyết áp cao có ảnh hưởng gì đến viêm nội mạc tử cung?,symptom,0
+Viêm buồng trứng có liên quan gì đến thiếu máu?,symptom,0
+sẩy thai bao gồm những gì,detail,0
+Sẩy thai gồm những gì?,detail,0
+"Khi sẩy thai, cơ thể sẽ xuất hiện những dấu hiệu nào?",detail,0
+Chữa thai ngoài tử cung tại nhà có hiệu quả không,treatment,0
+Có nên chữa thai ngoài tử cung tại nhà không?,treatment,0
+Chữa thai ngoài tử cung tại nhà có an toàn không?,treatment,0
+Tác dụng thực tiễn của u xơ tử cung,application,0
+sẩy thai được sử dụng trong trường hợp nào,application,0
+Các loại ung thư buồng trứng,subdisease,0
+Chữa viêm vùng chậu tại nhà có hiệu quả không,treatment,0
+Điều trị viêm vùng chậu tại nhà có mang lại hiệu quả không?,treatment,0
+Có nên tự điều trị viêm vùng chậu tại nhà không?,treatment,0
+Triệu chứng đặc trưng của vô kinh,symptom,0
+Vô kinh có triệu chứng gì đặc trưng?,symptom,0
+Dấu hiệu đặc trưng của vô kinh là gì?,symptom,0
+Nguyên nhân sâu xa dẫn tới viêm âm đạo,cause,0
+Nguyên nhân sâu xa gây viêm âm đạo là gì?,cause,0
+Viêm âm đạo do nguyên nhân gì gây ra?,cause,0
+Nếu bị mệt mỏi thì có thể đang mắc bệnh gì,disease,0
+Mệt mỏi có thể là dấu hiệu của bệnh gì?,disease,0
+Nếu cảm thấy mệt mỏi thường xuyên thì có thể mắc bệnh gì?,disease,0
+đa kinh đề cập đến vấn đề gì,topic,0
+Kể tên các dạng thai ngoài tử cung,subdisease,0
+Bệnh viêm nội mạc tử cung chia thành những thể nào,subdisease,0
+Viêm nội mạc tử cung có mấy loại?,subdisease,0
+Các thể bệnh viêm nội mạc tử cung là gì?,subdisease,0
+Điều trị viêm âm đạo như thế nào,treatment,0
+Nếu bị khí hư có mùi hôi thì có thể đang mắc bệnh gì,disease,0
+hội chứng buồng trứng đa nang thường gặp trong bệnh gì,disease,0
+"Khi siêu âm, cần lưu ý gì để điều trị viêm nội mạc tử cung?",disease,0
+Mô tả chi tiết về viêm niệu đạo,detail,0
+Viêm niệu đạo có biểu hiện như thế nào?,detail,0
+Mô tả cụ thể về viêm niệu đạo?,detail,0
+Có bệnh nền nào khiến lạc nội mạc tử cung nặng hơn không,riskfactor,0
+Bệnh lý nào làm lạc nội mạc tử cung trở nên nghiêm trọng hơn?,riskfactor,0
+Có bệnh lý nào làm lạc nội mạc tử cung nặng hơn không?,riskfactor,0
+"Nguyên nhân, triệu chứng và điều trị thai lưu",symptom|treatment|cause,0
+Thai lưu do đâu và có triệu chứng gì?,symptom|treatment|cause,0
+Điều trị thai lưu như thế nào?,symptom|treatment|cause,0
+Lý do khiến dễ bị tiểu không kiểm soát,cause,0
+Cách tốt nhất để phòng tránh ung thư nội mạc tử cung,prevention,0
+Cách tốt nhất để phòng ngừa ung thư nội mạc tử cung?,prevention,0
+Làm gì để giảm nguy cơ mắc ung thư nội mạc tử cung?,prevention,0
+Triệu chứng đặc trưng của hội chứng buồng trứng đa nang,symptom,0
+Triệu chứng đặc trưng của hội chứng buồng trứng đa nang là gì?,symptom,0
+Hội chứng buồng trứng đa nang có triệu chứng gì?,symptom,0
+Dấu hiệu nhiễm HPV,symptom,0
+Dấu hiệu nhận biết nhiễm HPV là gì?,symptom,0
+Có dấu hiệu nào đặc trưng khi nhiễm HPV không?,symptom,0
+Khái niệm về nhiễm nấm âm đạo,definition,0
+Nhiễm nấm âm đạo là gì?,definition,0
+Hãy đưa ra định nghĩa về tình trạng nhiễm nấm âm đạo?,definition,0
+Mô tả kỹ hơn ung thư buồng trứng,detail,0
+Hãy mô tả chi tiết hơn về bệnh ung thư buồng trứng,detail,0
+Thông tin chi tiết về ung thư buồng trứng là gì?,detail,0
+Các loại sinh non,subdisease,0
+Kể tên các dạng viêm buồng trứng,subdisease,0
+Lời khuyên khi bị viêm âm đạo,advice,0
+Bị viêm âm đạo nên làm gì?,advice,0
+Cách chăm sóc khi bị viêm âm đạo?,advice,0
+loạn khuẩn âm đạo liên quan đến chủ đề gì,topic,0
+Yếu tố nguy cơ của viêm niệu đạo,riskfactor,0
+Những yếu tố nào gây nguy cơ viêm niệu đạo?,riskfactor,0
+Những yếu tố nào có thể dẫn đến viêm niệu đạo?,riskfactor,0
+Vì sao bị sinh non,cause,0
+Sinh non do nguyên nhân gì?,cause,0
+Vì sao nhiều người bị sinh non?,cause,0
+Yếu tố nguy cơ của đa nang buồng trứng,riskfactor,0
+Đa nang buồng trứng dễ gặp ở ai?,riskfactor,0
+Những yếu tố nào làm tăng nguy cơ đa nang buồng trứng?,riskfactor,0
+Điều trị viêm đường tiết niệu có cần phẫu thuật không,treatment,0
+Điều trị viêm đường tiết niệu có cần thiết phải phẫu thuật?,treatment,0
+Có cần phải phẫu thuật để điều trị viêm đường tiết niệu không?,treatment,0
+Ai cần đi khám sớm vì nguy cơ ung thư buồng trứng,riskfactor,0
+Nếu có ung thư buồng trứng thì cần kiêng gì,advice,0
+Bị ung thư buồng trứng thì nên kiêng gì?,advice,0
+Ung thư buồng trứng cần tránh ăn gì?,advice,0
+viêm vùng chậu có nghĩa là gì trong y học,definition,0
+Viêm vùng chậu là tình trạng gì vậy?,definition,0
+Viêm vùng chậu nguy hiểm không?,definition,0
+Người nào có nguy cơ cao bị tiền mãn kinh,riskfactor,0
+Cách dùng viêm niệu đạo trong y khoa,application,0
+Ai có khả năng mắc tiểu không kiểm soát cao nhất,population,0
+Khi bị mãn kinh nên làm gì và chữa thế nào,advice|treatment,0
+Khái niệm cơ bản về viêm vùng chậu,definition,0
+Viêm vùng chậu là gì? Hãy giải thích một số khái niệm cơ bản,definition,0
+Những khái niệm cơ bản về viêm vùng chậu là gì?,definition,0
+mãn kinh đề cập đến vấn đề gì,topic,0
+đau bụng dưới thường gặp trong bệnh gì,disease,0
+Yếu tố nguy cơ và cách phòng tránh lạc nội mạc tử cung,riskfactor|prevention,0
+Các loại viêm âm đạo,subdisease,0
+Viêm âm đạo có bao nhiêu loại?,subdisease,0
+Các loại viêm âm đạo thường gặp là gì?,subdisease,0
+Triệu chứng và nguyên nhân của tiểu không kiểm soát,symptom|cause,0
+Bệnh đau bụng kinh chia thành những thể nào,subdisease,0
+Đau bụng kinh có mấy thể?,subdisease,0
+Đau bụng kinh được chia thành những thể nào?,subdisease,0
+Chủ đề vô kinh là gì,topic,0
+Lời khuyên khi bị đa nang buồng trứng,advice,0
+Bị đa nang buồng trứng thì cần làm gì?,advice,0
+Đa nang buồng trứng nên chú ý những gì?,advice,0
+Những điều cần tránh khi có tiểu không kiểm soát,advice,0
+Cần tránh những gì khi bị tiểu không kiểm soát?,advice,0
+Có những điều gì cần tránh khi bị rối loạn tiểu?,advice,0
+Lợi ích của việc áp dụng viêm âm đạo,application,0
+vô kinh liên quan tới bệnh nào,disease,0
+Vô kinh có thể là dấu hiệu của bệnh gì?,disease,0
+Những bệnh nào có thể gây ra tình trạng vô kinh?,disease,0
+Thói quen giúp hạn chế ung thư cổ tử cung,prevention,0
+lạc nội mạc tử cung là dấu hiệu của bệnh nào,disease,0
+Định nghĩa và đối tượng nguy cơ của đau bụng kinh,definition|population,0
+Có thuốc nào dùng cho hội chứng buồng trứng đa nang,treatment,0
+Dưới đây là danh sách các câu hỏi đã được viết lại theo yêu cầu của bạn:,treatment,0
+Thuốc gì điều trị hội chứng buồng trứng đa nang?,treatment,0
+tiểu không kiểm soát có thường gặp ở trẻ em không,population,0
+Trẻ em có thường bị tiểu không tự chủ không?,population,0
+Tiểu không kiểm soát có phổ biến ở trẻ không?,population,0
+Phân loại viêm buồng trứng cùng dấu hiệu nhận biết,subdisease|symptom,0
+thai ngoài tử cung có thể do bệnh gì gây ra,disease,0
+Lời khuyên và phương pháp điều trị lạc nội mạc tử cung,advice|treatment,0
+Phân nhóm bệnh sinh non,subdisease,0
+viêm buồng trứng phản ánh tình trạng bệnh lý nào,disease,0
+Nguy cơ về sức khỏe khi bị loạn khuẩn âm đạo,complication,0
+Loạn khuẩn âm đạo có nguy hiểm không?,complication,0
+Bị loạn khuẩn âm đạo thì sức khỏe có ảnh hưởng gì?,complication,0
+Cách xử lý an toàn khi gặp thai lưu,advice,0
+thống kinh thường gặp trong bệnh gì,disease,0
+Khi bị đa kinh nên làm gì và chữa thế nào,advice|treatment,0
+Nên làm gì khi có hội chứng buồng trứng đa nang,advice,0
+Nhiễm nấm âm đạo nếu không được điều trị có thể gây ra những hậu quả gì?,advice,0
+"Khi mắc hội chứng buồng trứng đa nang, nên làm gì để điều trị hiệu quả?",advice,0
+Lời khuyên khi bị ung thư buồng trứng,advice,0
+u nang buồng trứng có mấy thể chính,subdisease,0
+U nang buồng trứng có bao nhiêu loại chính?,subdisease,0
+Những thể nào của u nang buồng trứng được coi là phổ biến?,subdisease,0
+Lợi ích của việc áp dụng vô kinh,application,0
+Có bệnh nền nào khiến viêm cổ tử cung nặng hơn không,riskfactor,0
+ra máu sau quan hệ liên quan tới bệnh nào,disease,0
+Khái niệm cơ bản về tiền mãn kinh,definition,0
+Tiền mãn kinh có những đặc điểm gì?,definition,0
+Tiền mãn kinh là gì và có những biểu hiện ra sao?,definition,0
+Có vaccine hoặc thuốc dự phòng thống kinh không,prevention,0
+Có biện pháp tiêm vaccine hoặc dùng thuốc để dự phòng thống kinh không?,prevention,0
+Thống kinh có thể phòng ngừa bằng vaccine hoặc thuốc không?,prevention,0
+sinh non: vì sao bị và thường gặp ở ai,cause|population,0
+Điều gì gây ra lạc nội mạc tử cung,cause,0
+Nguyên nhân nào dẫn đến tình trạng lạc nội mạc tử cung?,cause,0
+Những yếu tố nào gây ra lạc nội mạc tử cung?,cause,0
+Những điều cần biết về u nang buồng trứng,detail,0
+Cần chú ý những gì về u nang buồng trứng?,detail,0
+U nang buồng trứng có những đặc điểm gì?,detail,0
+viêm cổ tử cung: biến chứng và hướng điều trị,treatment|complication,0
+Triệu chứng đặc trưng của thai ngoài tử cung,symptom,0
+Những triệu chứng đặc trưng của thai ngoài tử cung là gì?,symptom,0
+Làm sao nhận biết thai ngoài tử cung qua các triệu chứng?,symptom,0
+đau bụng kinh: biến chứng và hướng điều trị,treatment|complication,0
+Yếu tố nguy cơ và cách phòng tránh viêm nội mạc tử cung,riskfactor|prevention,0
+Những yếu tố rủi ro và biện pháp ngăn ngừa viêm nội mạc tử cung là gì?,riskfactor|prevention,0
+Làm thế nào để tránh và nhận biết các yếu tố nguy cơ gây viêm nội mạc tử cung?,riskfactor|prevention,0
+Làm sao để phòng ngừa đa nang buồng trứng và ai dễ mắc,riskfactor|prevention,0
+mất ngủ có thể do bệnh gì gây ra,disease,0
+vô kinh được sử dụng trong trường hợp nào,application,0
+Nếu viêm buồng trứng tiến triển nặng sẽ ra sao,complication,0
+Viêm buồng trứng nặng có nguy hiểm không?,complication,0
+Nếu viêm buồng trứng nặng thì sẽ thế nào?,complication,0
+Bác sĩ thường điều trị viêm cổ tử cung bằng cách nào,treatment,0
+Ai dễ bị đa nang buồng trứng,population,0
+Những ai dễ mắc đa nang buồng trứng?,population,0
+Ai có nguy cơ cao bị đa nang buồng trứng?,population,0
+Thói quen giúp hạn chế viêm nội mạc tử cung,prevention,0
+viêm cổ tử cung thường được áp dụng ra sao trong điều trị,application,0
+Bệnh u xơ tử cung chia thành những thể nào,subdisease,0
+U xơ tử cung có mấy loại?,subdisease,0
+Bệnh u xơ tử cung phân thành những thể nào?,subdisease,0
+Phác đồ cho sẩy thai,treatment,0
+Phương pháp điều trị sẩy thai?,treatment,0
+Sẩy thai có cần phác đồ đặc biệt không?,treatment,0
+Mô tả chi tiết về rong kinh,detail,0
+Điều trị mãn kinh và các biến chứng có thể gặp,treatment|complication,0
+Khi viêm âm đạo thì nên đi khám ngay không,advice,0
+rong kinh gồm các nhóm nào,subdisease,0
+Các loại rong kinh thường gặp có những nhóm nào?,subdisease,0
+Rong kinh chia thành mấy nhóm?,subdisease,0
+Thông tin thêm về đa kinh,detail,0
+"Đa kinh là gì, có thêm thông tin gì về nó?",detail,0
+Cho mình biết thêm về tình trạng đa kinh?,detail,0
+viêm nội mạc tử cung thường gặp ở lứa tuổi nào,population,0
+Viêm nội mạc tử cung phổ biến ở độ tuổi nào?,population,0
+Độ tuổi nào thường bị viêm nội mạc tử cung?,population,0
+Tác dụng thực tiễn của loạn khuẩn âm đạo,application,0
+Điều trị viêm buồng trứng và các biến chứng có thể gặp,treatment|complication,0
+Những điều cần tránh khi có tiền mãn kinh,advice,0
+Tiền mãn kinh nên tránh những gì?,advice,0
+"Mình đang tiền mãn kinh, có những điều gì cần kiêng cữ?",advice,0
+vô kinh đề cập đến vấn đề gì,topic,0
+Cách tốt nhất để phòng tránh đa nang buồng trứng,prevention,0
+Khái niệm về thai ngoài tử cung,definition,0
+Thai ngoài tử cung có đặc điểm gì?,definition,0
+Bạn giải thích khái niệm thai ngoài tử cung được không?,definition,0
+Phân loại viêm nội mạc tử cung cùng dấu hiệu nhận biết,subdisease|symptom,0
+Thế nào là viêm nội mạc tử cung và dấu hiệu nhận biết?,subdisease|symptom,0
+Làm thế nào để biết mình bị viêm nội mạc tử cung?,subdisease|symptom,0
+viêm nội mạc tử cung thường được áp dụng ra sao trong điều trị,application,0
+bốc hỏa là biểu hiện của bệnh gì,disease,0
+viêm buồng trứng có thường gặp ở trẻ em không,population,0
+Trẻ em có thường bị viêm buồng trứng không?,population,0
+Viêm buồng trứng có phổ biến ở trẻ em?,population,0
+Các thể của rong kinh,subdisease,0
+Viêm buồng trứng dậy thì cần làm gì?,subdisease,0
+Cách xử lý viêm buồng trứng ở tuổi dậy thì?,subdisease,0
+Có vaccine hoặc thuốc dự phòng ung thư nội mạc tử cung không,prevention,0
+Có vaccine hay thuốc nào dự phòng ung thư nội mạc tử cung không?,prevention,0
+Ung thư nội mạc tử cung có thể phòng ngừa bằng vaccine hoặc thuốc không?,prevention,0
+Cách dùng đa kinh trong y khoa,application,0
+u nang buồng trứng thường được áp dụng ra sao trong điều trị,application,0
+viêm niệu đạo có mấy thể chính,subdisease,0
+Những rủi ro nào của việc nhiễm HPV có thể xảy ra sau phẫu thuật?,subdisease,0
+Viêm niệu đạo được chia thành bao nhiêu thể chính?,subdisease,0
+rong kinh được áp dụng để làm gì,application,0
+Nguyên nhân gây hội chứng buồng trứng đa nang,cause,0
+Hội chứng buồng trứng đa nang do đâu?,cause,0
+Nguyên nhân nào dẫn đến hội chứng buồng trứng đa nang?,cause,0
+Ai cần đi khám sớm vì nguy cơ ung thư nội mạc tử cung,riskfactor,0
+Những người nào cần đi khám sớm vì nguy cơ ung thư nội mạc tử cung?,riskfactor,0
+Điều trị mãn kinh có cần phẫu thuật không,treatment,0
+Điều trị mãn kinh có cần phải phẫu thuật không?,treatment,0
+Điều trị mãn kinh có cần phải mổ không?,treatment,0
+u xơ tử cung liên quan đến chủ đề gì,topic,0
+Vai trò của ung thư buồng trứng trong y học,application,0
+Các dấu hiệu nhận biết viêm cổ tử cung,symptom,0
+Rủi ro lâu dài của viêm niệu đạo,complication,0
+Khi rong kinh thì nên làm gì,advice,0
+Những biện pháp nào nên thực hiện khi gặp tình trạng rong kinh?,advice,0
+"Trong trường hợp rong kinh, cần làm gì để cải thiện?",advice,0
+"Triệu chứng, nguyên nhân và cách chữa mãn kinh",symptom|treatment|cause,0
+Mãn kinh có những triệu chứng nào?,symptom|treatment|cause,0
+Nguyên nhân và cách khắc phục mãn kinh?,symptom|treatment|cause,0
+Khi ung thư nội mạc tử cung thì cần lưu ý gì,advice,0
+Cần lưu ý gì khi bị ung thư nội mạc tử cung?,advice,0
+Có những điều gì cần lưu ý khi bị ung thư nội mạc tử cung?,advice,0
+Nguyên nhân phổ biến nhất của u nang buồng trứng,cause,0
+Nguyên nhân hàng đầu gây u nang buồng trứng là gì?,cause,0
+U nang buồng trứng thường do nguyên nhân nào?,cause,0
+Có yếu tố môi trường nào khiến đa nang buồng trứng không,cause,0
+Chữa mãn kinh tại nhà có hiệu quả không,treatment,0
+Có cách nào chữa mãn kinh hiệu quả tại nhà?,treatment,0
+Chữa mãn kinh bằng cách nào tại nhà?,treatment,0
+Chi tiết quan trọng về viêm nội mạc tử cung,detail,0
+Viêm nội mạc tử cung có những đặc điểm cần lưu ý gì?,detail,0
+Những thông tin quan trọng về viêm nội mạc tử cung là gì?,detail,0
+khí hư có mùi hôi có thể do bệnh gì gây ra,disease,0
+đa kinh là dấu hiệu của bệnh nào,disease,0
+Nếu có hội chứng buồng trứng đa nang thì cần kiêng gì,advice,0
+Khi bị ung thư buồng trứng nên làm gì và chữa thế nào,advice|treatment,0
+Triệu chứng và nguyên nhân của nhiễm nấm âm đạo,symptom|cause,0
+Dấu hiệu và nguyên do gây nhiễm nấm âm đạo là gì?,symptom|cause,0
+Hướng dẫn cách nhận biết và tìm hiểu nguyên nhân nhiễm nấm âm đạo?,symptom|cause,0
+Cách dùng sinh non trong y khoa,application,0
+Triệu chứng và cách điều trị lạc nội mạc tử cung,symptom|treatment,0
+Lạc nội mạc tử cung có triệu chứng gì và cách điều trị ra sao?,symptom|treatment,0
+"Nếu bị lạc nội mạc tử cung, cần làm gì để điều trị?",symptom|treatment,0
+Có triệu chứng tiềm ẩn nào của viêm âm đạo không,symptom,0
+"Đa kinh trong thai kỳ, bầu nên làm gì?",symptom,0
+Tư vấn cách xử lý khi bị đa kinh khi mang thai?,symptom,0
+Nếu bị tiểu rát thì có thể đang mắc bệnh gì,disease,0
+Nếu bị thai ngoài tử cung thì có thể đang mắc bệnh gì,disease,0
+Phân loại nhiễm HPV,subdisease,0
+HPV có những loại nào?,subdisease,0
+Nhiễm HPV được phân loại như thế nào?,subdisease,0
+Chữa ung thư buồng trứng tại nhà có hiệu quả không,treatment,0
+Chữa ung thư buồng trứng ở nhà có được không?,treatment,0
+Đã ai chữa khỏi ung thư buồng trứng bằng cách điều trị tại nhà chưa?,treatment,0
+u nang buồng trứng là bệnh gì,disease,0
+u nang ở buồng trứng là bệnh gì vậy?,disease,0
+thế nào là u nang buồng trứng?,disease,0
+Chế độ sinh hoạt nào giúp phòng tránh thống kinh,prevention,0
+Xét nghiệm máu phát hiện thai ngoài tử cung như nào?,prevention,0
+Thai ngoài tử cung có thể biết qua xét nghiệm máu không?,prevention,0
+Biến chứng của thai lưu,complication,0
+Thai lưu có thể gây ra những biến chứng gì?,complication,0
+Những hậu quả nào có thể xảy ra do thai lưu?,complication,0
+Ứng dụng của đa nang buồng trứng trong điều trị,application,0
+tiểu buốt là biểu hiện của bệnh gì,disease,0
+Tiểu buốt có thể là dấu hiệu của bệnh gì?,disease,0
+Biểu hiện tiểu buốt cho thấy bạn có thể mắc bệnh gì?,disease,0
+Vì sao mắc thống kinh và có triệu chứng gì,symptom|cause,0
+tiền mãn kinh thuộc chủ đề nào,topic,0
+Tiền mãn kinh thuộc lĩnh vực nào?,topic,0
+Tiền mãn kinh là vấn đề gì?,topic,0
+thống kinh có làm tăng nguy cơ tử vong không,complication,0
+Thống kinh có gây nguy hiểm gì không?,complication,0
+Thống kinh có ảnh hưởng gì đến sức khỏe không?,complication,0
+Thông tin thêm về thống kinh,detail,0
+Có những thông tin gì thêm về thống kinh?,detail,0
+Những thông tin bổ sung về thống kinh là gì?,detail,0
+thống kinh liên quan tới bệnh nào,disease,0
+Thống kinh có liên quan đến bệnh gì không?,disease,0
+Thống kinh có thể dẫn đến bệnh nào?,disease,0
+ung thư nội mạc tử cung bao gồm những gì,detail,0
+Ung thư nội mạc tử cung gồm những loại nào?,detail,0
+Các triệu chứng và biến chứng của ung thư nội mạc tử cung là gì?,detail,0
+Chế độ sinh hoạt nào giúp phòng tránh loạn khuẩn âm đạo,prevention,0
+Có vaccine hoặc thuốc dự phòng u xơ tử cung không,prevention,0
+Có loại vaccine hoặc thuốc nào để dự phòng u xơ tử cung không?,prevention,0
+Liệu có phương pháp tiêm phòng hoặc dùng thuốc để ngăn ngừa u xơ tử cung?,prevention,0
+thống kinh phổ biến ở phụ nữ sau sinh không,population,0
+Phụ nữ sau sinh có thường bị đau bụng kinh không?,population,0
+Thống kinh có phổ biến ở phụ nữ sau khi sinh con không?,population,0
+nhiễm nấm âm đạo thuộc bệnh nào,disease,0
+Biến chứng của loạn khuẩn âm đạo,complication,0
+Các biến chứng có thể xảy ra từ loạn khuẩn âm đạo là gì?,complication,0
+Những hậu quả nào có thể xảy ra do loạn khuẩn âm đạo?,complication,0
+Chi tiết quan trọng về thai lưu,detail,0
+Những thông tin cần biết về thai lưu?,detail,0
+Thai lưu là gì và có những điểm gì cần chú ý?,detail,0
+Thói quen giúp hạn chế loạn khuẩn âm đạo,prevention,0
+Những thói quen nào giúp giảm nguy cơ loạn khuẩn âm đạo?,prevention,0
+Những thói quen nào có thể ngăn ngừa loạn khuẩn âm đạo?,prevention,0
+Rủi ro lâu dài của thai lưu,complication,0
+Thai lưu có những rủi ro gì về lâu dài?,complication,0
+Rủi ro lâu dài của thai lưu là gì?,complication,0
+Biểu hiện khi mắc viêm niệu đạo,symptom,0
+Khi bị viêm niệu đạo có những dấu hiệu nào?,symptom,0
+Biểu hiện của bệnh viêm niệu đạo là gì?,symptom,0
+Vì sao bị thống kinh,cause,0
+Ứng dụng của sẩy thai trong điều trị,application,0
+u nang buồng trứng có thể do bệnh gì gây ra,disease,0
+Phòng bệnh viêm vùng chậu thế nào,prevention,0
+Cách phòng ngừa viêm vùng chậu như thế nào?,prevention,0
+Làm gì để không bị viêm vùng chậu?,prevention,0
+Tác dụng thực tiễn của tiểu không kiểm soát,application,0
+Nếu bị sẩy thai thì có thể đang mắc bệnh gì,disease,0
+Làm thế nào để ngừa sẩy thai,prevention,0
+"Khi cho con bú, hội chứng buồng trứng đa nang có thể được phân loại ra sao?",prevention,0
+Các biện pháp ngăn ngừa sẩy thai hiệu quả?,prevention,0
+Ai cần đi khám sớm vì nguy cơ thai lưu,riskfactor,0
+Những ai nên đi khám sớm vì nguy cơ thai lưu?,riskfactor,0
+Ai cần đi khám bác sĩ sớm để phòng ngừa thai lưu?,riskfactor,0
+Phân loại thống kinh cùng dấu hiệu nhận biết,subdisease|symptom,0
+"Triệu chứng, nguyên nhân và cách chữa u nang buồng trứng",symptom|treatment|cause,0
+U nang buồng trứng có những triệu chứng và nguyên nhân nào?,symptom|treatment|cause,0
+Cách chữa u nang buồng trứng như thế nào?,symptom|treatment|cause,0
+Tìm hiểu về ung thư buồng trứng,topic,0
+Dấu hiệu viêm cổ tử cung,symptom,0
+Những dấu hiệu nào cho thấy bị viêm cổ tử cung?,symptom,0
+Làm thế nào để nhận biết viêm cổ tử cung?,symptom,0
+Bệnh thống kinh có thể dẫn đến vô sinh hoặc ung thư không,complication,0
+Khi nào thì biết mình đang mắc u xơ tử cung,symptom,0
+Làm sao để nhận biết u xơ tử cung?,symptom,0
+Dấu hiệu nào cho thấy bị u xơ tử cung?,symptom,0
+Khi đa kinh thì nên làm gì,advice,0
+"Khi bị đa kinh, cần phải làm gì để điều chỉnh?",advice,0
+Những biện pháp nên thực hiện khi gặp tình trạng đa kinh là gì?,advice,0
+thai ngoài tử cung có thường gặp ở trẻ em không,population,0
+Siêu âm thường có giúp gì trong điều trị vô kinh?,population,0
+Trẻ em có thể bị thai ngoài tử cung không?,population,0
+u nang buồng trứng có nghĩa là gì trong y học,definition,0
+U nang buồng trứng là gì?,definition,0
+U nang buồng trứng có phải là bệnh không?,definition,0
+Bạn hiểu thế nào về đa nang buồng trứng,definition,0
+Đa nang buồng trứng là tình trạng như thế nào?,definition,0
+Bạn giải thích giúp mình về bệnh đa nang buồng trứng được không?,definition,0
+loạn khuẩn âm đạo thường gặp trong bệnh gì,disease,0
+Ai có nguy cơ cao bị viêm vùng chậu,riskfactor,0
+Những người nào dễ bị viêm vùng chậu?,riskfactor,0
+Tìm hiểu về đa nang buồng trứng,topic,0
+Các thể của viêm nội mạc tử cung,subdisease,0
+Viêm nội mạc tử cung có những thể nào?,subdisease,0
+Các dạng viêm nội mạc tử cung là gì?,subdisease,0
+Nguyên nhân sâu xa dẫn tới viêm nội mạc tử cung,cause,0
+Nguyên nhân sâu xa của viêm nội mạc tử cung là gì?,cause,0
+Viêm nội mạc tử cung do những nguyên nhân sâu xa nào?,cause,0
+Các loại thống kinh,subdisease,0
+Có những loại thống kinh nào?,subdisease,0
+Thống kinh có mấy loại?,subdisease,0
+Thực phẩm nào giúp ngừa mãn kinh,prevention,0
+Ăn gì để ngừa mãn kinh?,prevention,0
+Thực phẩm nào giúp chống mãn kinh?,prevention,0
+đa kinh xuất hiện từ yếu tố nào,cause,0
+Đa kinh do yếu tố nào gây ra?,cause,0
+Những yếu tố nào dẫn đến đa kinh?,cause,0
+Ai cần đi khám sớm vì nguy cơ viêm đường tiết niệu,riskfactor,0
+Ai cần đi khám sớm để phòng ngừa viêm đường tiết niệu?,riskfactor,0
+Những ai có nguy cơ viêm đường tiết niệu cao?,riskfactor,0
+lạc nội mạc tử cung là bệnh gì,disease,0
+Lối sống nào làm tăng nguy cơ viêm nội mạc tử cung,riskfactor,0
+ung thư cổ tử cung được sử dụng trong trường hợp nào,application,0
+Triệu chứng và nguyên nhân của viêm nội mạc tử cung,symptom|cause,0
+Viêm nội mạc tử cung gây ra những triệu chứng gì?,symptom|cause,0
+Nguyên nhân nào gây viêm nội mạc tử cung?,symptom|cause,0
+thống kinh được điều trị ra sao,treatment,0
+loạn khuẩn âm đạo thường được áp dụng ra sao trong điều trị,application,0
+Nguyên nhân gây viêm vùng chậu,cause,0
+Hãy chỉ ra các nguyên nhân gây viêm vùng chậu,cause,0
+Những yếu tố nào dẫn đến viêm vùng chậu?,cause,0
+Những điều cần biết về tiền mãn kinh,detail,0
+Tiền mãn kinh có những đặc điểm gì?,detail,0
+Cần lưu ý gì về tiền mãn kinh?,detail,0
+nhiễm HPV thuộc chủ đề nào,topic,0
+Khi viêm âm đạo thì cần lưu ý gì,advice,0
+Viêm âm đạo cần chú ý những gì?,advice,0
+Khi bị viêm âm đạo thì phải làm sao?,advice,0
+đau bụng kinh dữ dội là bệnh gì,disease,0
+vô kinh có thường gặp ở trẻ em không,population,0
+Vô kinh có hay gặp ở bé gái không?,population,0
+Trẻ em có bị vô kinh không?,population,0
+Ai cần đi khám sớm vì nguy cơ nhiễm HPV,riskfactor,0
+Điều trị ung thư nội mạc tử cung có cần phẫu thuật không,treatment,0
+Phải phẫu thuật khi điều trị ung thư nội mạc tử cung không?,treatment,0
+Thói quen giúp hạn chế viêm âm đạo,prevention,0
+Những thói quen nào giúp giảm nguy cơ viêm âm đạo?,prevention,0
+Những phương pháp nào giúp hạn chế tình trạng viêm âm đạo?,prevention,0
+Lời khuyên khi bị rong kinh,advice,0
+Đối tượng nào cần lưu ý về u xơ tử cung,population,0
+Mô tả chi tiết về viêm âm đạo,detail,0
+Viêm âm đạo có những triệu chứng gì?,detail,0
+Mô tả chi tiết các triệu chứng của viêm âm đạo?,detail,0
+Định nghĩa và đối tượng nguy cơ của viêm niệu đạo,definition|population,0
+nhiễm nấm âm đạo: biến chứng và hướng điều trị,treatment|complication,0
+sinh non là biểu hiện của bệnh gì,disease,0
+Thông tin về đau bụng kinh,topic,0
+u xơ tử cung thuộc bệnh nào,disease,0
+U xơ tử cung thuộc nhóm bệnh gì?,disease,0
+Bệnh u xơ tử cung là bệnh gì?,disease,0
+Cách xử lý an toàn khi gặp mãn kinh,advice,0
+Làm gì để xử lý an toàn khi mãn kinh?,advice,0
+Mãn kinh nên làm thế nào để an toàn?,advice,0
+"Nguyên nhân, triệu chứng và điều trị ung thư buồng trứng",symptom|treatment|cause,0
+viêm niệu đạo có làm tăng nguy cơ tử vong không,complication,0
+đau bụng kinh: vì sao bị và thường gặp ở ai,cause|population,0
+viêm niệu đạo là thuật ngữ chỉ điều gì,definition,0
+Hậu quả nếu bị tiểu không kiểm soát,complication,0
+Tiền mãn kinh có liên quan gì đến tiểu đường thai kỳ?,complication,0
+Phụ nữ tiền mãn kinh có nguy cơ bị tiểu đường thai kỳ không?,complication,0
+Các điểm chính của viêm niệu đạo,topic,0
+Tìm hiểu về ung thư nội mạc tử cung,topic,0
+Lời khuyên khi bị thai ngoài tử cung,advice,0
+Mình bị thai ngoài tử cung thì nên làm gì?,advice,0
+Bị thai ngoài tử cung thì cần lưu ý những gì?,advice,0
+Lý do khiến dễ bị viêm vùng chậu,cause,0
+Tại sao dễ bị viêm vùng chậu?,cause,0
+Những lý do khiến dễ bị viêm vùng chậu là gì?,cause,0
+viêm âm đạo có thể do bệnh gì gây ra,disease,0
+Siêu âm nâng cao thuộc phần nào,subtopic,0
+Các phương pháp chữa ung thư buồng trứng,treatment,0
+Các cách điều trị ung thư buồng trứng?,treatment,0
+Có những phương pháp nào chữa ung thư buồng trứng?,treatment,0
+Cách chữa rong kinh là gì,treatment,0
+ung thư nội mạc tử cung thường gặp ở lứa tuổi nào,population,0
+Ung thư nội mạc tử cung thường gặp ở độ tuổi nào?,population,0
+Độ tuổi nào dễ bị ung thư nội mạc tử cung?,population,0
+Khái niệm về thai lưu,definition,0
+Làm sao nhận biết ung thư nội mạc tử cung,symptom,0
+Làm thế nào để nhận biết ung thư nội mạc tử cung?,symptom,0
+Các dấu hiệu nào giúp phát hiện ung thư nội mạc tử cung?,symptom,0
+Các loại sẩy thai,subdisease,0
+Ứng dụng của viêm âm đạo trong điều trị,application,0
+Các loại viêm niệu đạo,subdisease,0
+Có những loại viêm niệu đạo nào?,subdisease,0
+Các bệnh viêm niệu đạo khác nhau như thế nào?,subdisease,0
+đau bụng kinh thuộc chủ đề nào,topic,0
+u xơ tử cung phản ánh tình trạng bệnh lý nào,disease,0
+vô kinh gồm các nhóm nào,subdisease,0
+Vô kinh chia thành những nhóm nào?,subdisease,0
+Có mấy loại vô kinh?,subdisease,0
+Phân loại sẩy thai,subdisease,0
+đau bụng kinh: thông tin quan trọng,detail,0
+Những thông tin quan trọng về đau bụng kinh là gì?,detail,0
+Cần lưu ý những điểm gì khi nói về đau bụng kinh?,detail,0
+Tại sao nhiều người mắc đa kinh,cause,0
+Tại sao có nhiều người bị đa kinh?,cause,0
+Vì sao nhiều phụ nữ bị đa kinh?,cause,0
+Đối tượng nào cần lưu ý về lạc nội mạc tử cung,population,0
+u nang buồng trứng là biểu hiện của bệnh gì,disease,0
+"Triệu chứng, nguyên nhân và cách chữa ung thư cổ tử cung",symptom|treatment|cause,0
+Chủ đề u nang buồng trứng là gì,topic,0
+đa kinh là bệnh gì,disease,0
+bốc hỏa có thể do bệnh gì gây ra,disease,0
+Thói quen nào dễ gây viêm cổ tử cung,riskfactor,0
+Khi u xơ tử cung thì cần lưu ý gì,advice,0
+U xơ tử cung có cần chú ý gì đặc biệt không?,advice,0
+"Mình bị u xơ tử cung, nên cẩn thận những gì?",advice,0
+Định nghĩa thai ngoài tử cung,definition,0
+Phòng bệnh ung thư buồng trứng thế nào,prevention,0
+Ai cần đi khám sớm vì nguy cơ viêm buồng trứng,riskfactor,0
+Ai cần đi khám sớm để tránh viêm buồng trứng?,riskfactor,0
+Ai có nguy cơ viêm buồng trứng cần đi khám sớm?,riskfactor,0
+đa nang buồng trứng có làm tăng nguy cơ tử vong không,complication,0
+Đa nang buồng trứng có nguy hiểm đến tính mạng không?,complication,0
+Nếu có u xơ tử cung thì cần kiêng gì,advice,0
+U xơ tử cung phải kiêng ăn uống gì?,advice,0
+Cần chú ý gì khi bị u xơ tử cung?,advice,0
+ung thư nội mạc tử cung có dấu hiệu ban đầu ra sao,symptom,0
+Lạc nội mạc tử cung có liên quan đến thiếu máu không?,symptom,0
+Thiếu máu có phải là một trong những dấu hiệu của lạc nội mạc tử cung?,symptom,0
+ung thư nội mạc tử cung là dấu hiệu của bệnh nào,disease,0
+Lợi ích của việc áp dụng viêm niệu đạo,application,0
+Thói quen giúp hạn chế nhiễm HPV,prevention,0
+Bệnh hội chứng buồng trứng đa nang chia thành những thể nào,subdisease,0
+Hội chứng buồng trứng đa nang có mấy thể?,subdisease,0
+Buồng trứng đa nang gồm những thể nào?,subdisease,0
+Nếu thai lưu tiến triển nặng sẽ ra sao,complication,0
+mất ngủ phản ánh tình trạng bệnh lý nào,disease,0
+Có bệnh nền nào khiến ung thư nội mạc tử cung nặng hơn không,riskfactor,0
+Những bệnh nền nào có thể làm ung thư nội mạc tử cung thêm nặng?,riskfactor,0
+Ung thư nội mạc tử cung có thể nặng hơn do bệnh nền nào?,riskfactor,0
+ung thư buồng trứng có gây di chứng gì không,complication,0
+Ung thư buồng trứng có để lại di chứng không?,complication,0
+Di chứng của bệnh ung thư buồng trứng ra sao?,complication,0
